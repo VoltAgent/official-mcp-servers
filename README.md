@@ -561,6 +561,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[LogBrew](https://github.com/LogBrewCo/mcp)** - Read production errors, logs and traces from LogBrew
 - **[GetYouTubeTranscript](https://github.com/tubeagentkit/youtube-mcp)** - YouTube transcripts, search, channel and playlist browsing
 - **[SearchApi](https://www.searchapi.io/integrations/mcp)** - Google, Bing, YouTube, Amazon and 100+ search engines as JSON
+- **[Genaya](https://developer.genaya.com/mcp)** - Appointments, clients, invoices, calls and tasks for service businesses
 </details>
 
 ## 🔒 Security Notice
