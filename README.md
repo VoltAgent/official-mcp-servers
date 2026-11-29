@@ -566,6 +566,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Kreatix](https://github.com/abrahimceylan/kreatix-mcp)** - Schedule one video to many social media accounts
 - **[ValuEdge](https://valuedge.app/connect)** - Stock valuation, fundamentals, and optional portfolio insights via MCP ([Claude](https://claude.ai/directory/valuedge))
 - **[Frank AI Researcher](https://www.hifrank.ai/mcp)** - AI-moderated voice interviews with your own customers
+- **[AlphAI](https://alphai.io/mcp)** - Ticker-scored financial news and SEC Form 4 insider trades
 </details>
 
 ## 🔒 Security Notice
