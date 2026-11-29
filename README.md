@@ -563,6 +563,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Tempboxy](https://tempboxy.com/mcp-server)** - Disposable temporary email inboxes with OTP and link extraction
 - **[Kreatix](https://github.com/abrahimceylan/kreatix-mcp)** - Schedule one video to many social media accounts
 - **[AlphaSift](https://github.com/ZhuLinsen/alphasift)** - Multi-market quantitative stock screening with walk-forward validation
+- **[Levea](https://github.com/brajendrak00068/agentic-ai-video-production)** - Autonomous AI video editor with 37 MCP tools
 </details>
 
 ## 🔒 Security Notice
