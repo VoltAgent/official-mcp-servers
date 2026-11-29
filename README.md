@@ -560,6 +560,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[QRdx](https://github.com/qrdxinc/qrdx)** - Styled QR codes and barcodes with a scan check
 - **[LogBrew](https://github.com/LogBrewCo/mcp)** - Read production errors, logs and traces from LogBrew
 - **[GetYouTubeTranscript](https://github.com/tubeagentkit/youtube-mcp)** - YouTube transcripts, search, channel and playlist browsing
+- **[SearchApi](https://www.searchapi.io/integrations/mcp)** - Google, Bing, YouTube, Amazon and 100+ search engines as JSON
 </details>
 
 ## 🔒 Security Notice
