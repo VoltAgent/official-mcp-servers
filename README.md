@@ -559,6 +559,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Levea](https://github.com/brajendrak00068/agentic-ai-video-production)** - Autonomous AI video editor with 37 MCP tools
 - **[QRdx](https://github.com/qrdxinc/qrdx)** - Styled QR codes and barcodes with a scan check
 - **[LogBrew](https://github.com/LogBrewCo/mcp)** - Read production errors, logs and traces from LogBrew
+- **[GetYouTubeTranscript](https://github.com/tubeagentkit/youtube-mcp)** - YouTube transcripts, search, channel and playlist browsing
 </details>
 
 ## 🔒 Security Notice
