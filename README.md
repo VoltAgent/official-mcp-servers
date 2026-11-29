@@ -68,6 +68,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Azure DevOps](https://github.com/microsoft/azure-devops-mcp)** - Azure DevOps repos, work items and pipelines
 - **[Radar](https://github.com/skyhook-io/radar)** - Inspect, troubleshoot and operate Kubernetes clusters
 - **[Render](https://render.com/docs/mcp-server)** - Deploy and manage services, databases and environments on Render ([Claude](https://claude.com/marketplace/connectors/render))
+- **[Buddy](https://buddy.works/docs/ai-agents/mcp)** - Run pipelines, manage sandboxes and read logs in Buddy
 
 </details>
 
@@ -375,6 +376,9 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Wistia](https://docs.wistia.com/docs/mcp-server-guide)** - Manage Wistia media, episodes and webinars
 - **[DeepL](https://developers.deepl.com/docs/mcp)** - Translate text and documents with DeepL ([Claude](https://claude.com/marketplace/connectors/deepl))
 - **[Flourish](https://helpcenter.flourish.studio/hc/en-us/articles/16487012057999-Flourish-MCP-connector-an-intro)** - Build Flourish charts, maps and data stories
+- **[Kling AI Global Plugin](https://github.com/klingai-tech/claude-plugin)** - Generate images and videos; track tasks using global accounts
+- **[Kling AI China Plugin](https://github.com/klingai-tech/claude-plugin-cn)** - Generate images and videos; track tasks using China-region accounts ([OpenClaw Plugin](https://github.com/klingai-dev/openclaw-plugin))
+- **[Kling AI (Global & China)](https://kling.ai/app/mcp/guide)** - Official OAuth image and video generation MCP
 
 </details>
 
@@ -546,6 +550,15 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[looot](https://looot.ai/mcp)** - Remote MCP server to search and call 300+ data providers
 - **[LurkAPI](https://lurkapi.com/docs#claude)** - Public posts, ads and transcripts from 16 social platforms
 - **[Arcmira](https://github.com/arcmira/mcp)** - Search YouTube and podcast transcripts for timestamped quotes and mentions
+- **[Wiro AI](https://github.com/wiroai/Wiro-MCP)** - Run image, video, audio and LLM models, workflows and agents
+- **[SandBase CLI](https://github.com/sandbaseai/cli)** - Connect AI clients to 2,000+ models via MCP
+- **[ScanMalware](https://github.com/scanmalware/mcp-server)** - Keyless phishing URL scans, AI scam classification and campaign pivots ([Claude](https://claude.ai/directory/scanmalware))
+- **[UberLLM](https://uberllm.dev/docs/mcp)** - Generate images and video, price 500+ AI models, check balance
+- **[IPGeolocation.io](https://github.com/IPGeolocation/ipgeolocation-io-mcp)** - IP geolocation, company details, ASN, network, security and currency data
+- **[AlphaSift](https://github.com/ZhuLinsen/alphasift)** - Multi-market quantitative stock screening with walk-forward validation
+- **[Levea](https://github.com/brajendrak00068/agentic-ai-video-production)** - Autonomous AI video editor with 37 MCP tools
+- **[QRdx](https://github.com/qrdxinc/qrdx)** - Styled QR codes and barcodes with a scan check
+- **[LogBrew](https://github.com/LogBrewCo/mcp)** - Read production errors, logs and traces from LogBrew
 - **[GetYouTubeTranscript](https://github.com/tubeagentkit/youtube-mcp)** - YouTube transcripts, search, channel and playlist browsing
 </details>
 
