@@ -353,6 +353,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[matlab/matlab-mcp-server](https://github.com/matlab/matlab-mcp-server)** - Run MATLAB code from AI assistants
 - **[elevenlabs/elevenlabs-mcp](https://github.com/elevenlabs/elevenlabs-mcp)** - Text to speech and voice tools from ElevenLabs
 - **[SkyworkAI/Mureka-mcp](https://github.com/SkyworkAI/Mureka-mcp)** - Generate music with Mureka
+- **[lumimusic-ai/lumimusic-mcp](https://github.com/lumimusic-ai/lumimusic-mcp)** - Official Remote MCP server for LumiMusic AI Music Studio: generate songs across 7 AI models, remix, split up to 12 stems, analyze audio, and master lossless WAV (`https://mcp.lumimusic.ai/mcp`, OAuth 2.1)
 - **[zenml-io/mcp-zenml](https://github.com/zenml-io/mcp-zenml)** - Inspect ZenML pipelines and runs
 - **[video-db/agent-toolkit](https://github.com/video-db/agent-toolkit)** - Video search and editing with VideoDB
 - **[cloudinary/mcp-servers](https://github.com/cloudinary/mcp-servers)** - Cloudinary media management and transformation
