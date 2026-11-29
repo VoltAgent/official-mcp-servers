@@ -562,6 +562,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[GetYouTubeTranscript](https://github.com/tubeagentkit/youtube-mcp)** - YouTube transcripts, search, channel and playlist browsing
 - **[SearchApi](https://www.searchapi.io/integrations/mcp)** - Google, Bing, YouTube, Amazon and 100+ search engines as JSON
 - **[Genaya](https://developer.genaya.com/mcp)** - Appointments, clients, invoices, calls and tasks for service businesses
+- **[Tempboxy](https://tempboxy.com/mcp-server)** - Disposable temporary email inboxes with OTP and link extraction
 </details>
 
 ## 🔒 Security Notice
