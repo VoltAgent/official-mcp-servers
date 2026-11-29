@@ -555,13 +555,6 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[ScanMalware](https://github.com/scanmalware/mcp-server)** - Keyless phishing URL scans, AI scam classification and campaign pivots ([Claude](https://claude.ai/directory/scanmalware))
 - **[UberLLM](https://uberllm.dev/docs/mcp)** - Generate images and video, price 500+ AI models, check balance
 - **[IPGeolocation.io](https://github.com/IPGeolocation/ipgeolocation-io-mcp)** - IP geolocation, company details, ASN, network, security and currency data
-- **[QRdx](https://github.com/qrdxinc/qrdx)** - Styled QR codes and barcodes with a scan check
-- **[LogBrew](https://github.com/LogBrewCo/mcp)** - Read production errors, logs and traces from LogBrew
-- **[GetYouTubeTranscript](https://github.com/tubeagentkit/youtube-mcp)** - YouTube transcripts, search, channel and playlist browsing
-- **[SearchApi](https://www.searchapi.io/integrations/mcp)** - Google, Bing, YouTube, Amazon and 100+ search engines as JSON
-- **[Genaya](https://developer.genaya.com/mcp)** - Appointments, clients, invoices, calls and tasks for service businesses
-- **[Tempboxy](https://tempboxy.com/mcp-server)** - Disposable temporary email inboxes with OTP and link extraction
-- **[Kreatix](https://github.com/abrahimceylan/kreatix-mcp)** - Schedule one video to many social media accounts
 - **[AlphaSift](https://github.com/ZhuLinsen/alphasift)** - Multi-market quantitative stock screening with walk-forward validation
 - **[Levea](https://github.com/brajendrak00068/agentic-ai-video-production)** - Autonomous AI video editor with 37 MCP tools
 </details>
