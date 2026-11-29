@@ -562,6 +562,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Genaya](https://developer.genaya.com/mcp)** - Appointments, clients, invoices, calls and tasks for service businesses
 - **[Tempboxy](https://tempboxy.com/mcp-server)** - Disposable temporary email inboxes with OTP and link extraction
 - **[Kreatix](https://github.com/abrahimceylan/kreatix-mcp)** - Schedule one video to many social media accounts
+- **[AlphaSift](https://github.com/ZhuLinsen/alphasift)** - Multi-market quantitative stock screening with walk-forward validation
 </details>
 
 ## 🔒 Security Notice
