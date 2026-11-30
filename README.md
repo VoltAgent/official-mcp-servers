@@ -571,6 +571,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[No Stairs Please](https://nostairsplease.com/mcp)** - Small US live-music venues, specs and booking contacts
 - **[Leadsets](https://www.leadsets.ai/docs/mcp)** - Unlimited B2B Contact Data for AI Agents, Starting from $29/mo
 - **[Yaptake](https://yaptake.com/docs/agents)** - Edit talking-head video by transcript in the Yaptake Mac app
+- **[Publora](https://github.com/publora/mcp-server)** - Draft, schedule and publish posts to ten social networks ([Claude](https://claude.ai/directory/publora))
 </details>
 
 ## 🔒 Security Notice
