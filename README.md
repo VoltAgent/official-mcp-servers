@@ -529,6 +529,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Weave](https://docs.weaveos.com/integrations/mcp)** - Engineering metrics, pull requests and AI coding tool usage
 - **[Dot (getdot.ai)](https://docs.getdot.ai/developers/mcp)** - AI data analyst: answers, charts and SQL from your warehouse
 - **[Serply](https://serply.io/mcp)** - Google web, news, Scholar and jobs search, plus page scraping
+- **[OpenRadar](https://github.com/MikhailSagalaev/openradar)** - Open job and freelance market data for agents
 - **[Ausca](https://ausca.com/docs/mcp/)** - Discover metered agent services, prepare calls, verify receipts
 - **[HutchDB](https://github.com/ExpeditedProjects/hutchdb)** - Shared database for teams and AI agents, over MCP
 - **[Mysocial](https://github.com/mysocialio/mysocial-intelligence)** - Social media intelligence from connected content history and performance.
