@@ -571,6 +571,8 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[No Stairs Please](https://nostairsplease.com/mcp)** - Small US live-music venues, specs and booking contacts
 - **[Leadsets](https://www.leadsets.ai/docs/mcp)** - Unlimited B2B Contact Data for AI Agents, Starting from $29/mo
 - **[Yaptake](https://yaptake.com/docs/agents)** - Edit talking-head video by transcript in the Yaptake Mac app
+- **[H1DR4](https://h1dr4.dev/agents)** - Search public case files and compare street-incident records
+
 </details>
 
 ## 🔒 Security Notice
