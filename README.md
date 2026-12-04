@@ -534,6 +534,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Mysocial](https://github.com/mysocialio/mysocial-intelligence)** - Social media intelligence from connected content history and performance.
 - **[NeverApply](https://neverapply.co/features/mcp)** - Search jobs, tailor resumes and apply with your approval
 - **[ppl](https://withppl.com/agents)** - Personal CRM for AI agents: contacts, notes, reminders, follow-ups ([Repo](https://github.com/ppl-crm/ppl))
+- **[Fablun](https://github.com/Crimson-Pass/fablun-cli)** - Video object/character swap (H3 Pro) and 16+ AI video & image models via one pay-as-you-go API ([Docs](https://fablun.com/docs))
 - **[Sourcey](https://github.com/sourcey/mcp-server)** - Find startup offers and inspect Agent Readiness evidence
 - **[PlaceCall](https://github.com/voygr-tech/placecall)** - AI agent places real phone calls to US businesses
 - **[MemorySync](https://memorysync.io/mcp)** - Search and store durable facts, preferences and decisions across sessions
