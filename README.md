@@ -576,6 +576,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Yaptake](https://yaptake.com/docs/agents)** - Edit talking-head video by transcript in the Yaptake Mac app
 - **[Glasp](https://glasp.co/mcp)** - Search your saved web, PDF, YouTube and Kindle highlights
 - **[MemoryRouter](https://memoryrouter.ai/mcp)** - One memory across ChatGPT, Claude and every MCP client
+- **[Kite](https://kite.new/docs/mcp)** - Create and edit editable UI designs in a shared canvas
 </details>
 
 ## 🔒 Security Notice
