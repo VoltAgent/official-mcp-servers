@@ -583,6 +583,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Publora](https://github.com/publora/mcp-server)** - Draft, schedule and publish posts to ten social networks ([Claude](https://claude.ai/directory/publora))
 - **[Enform](https://enform.co/docs/mcp)** - Build branded surveys and forms, then read what people answered
 - **[Slatebox](https://github.com/Slatebox/slatebox)** - Open-source team canvas for mind maps, flowcharts and diagrams
+- **[AssetFeed](https://github.com/assetfeed/assetfeed-mcp)** - Market data for crypto, stocks, ETFs, forex and commodities
 </details>
 
 ## 🔒 Security Notice
