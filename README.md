@@ -580,6 +580,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[SiftingIO](https://sifting.io/integrations/mcp)** - Read-only stock, forex and crypto prices, history and market calendars
 - **[Investboard](https://investboard.com/product/mcp)** - Analyze portfolios and compare changes against your investment plan
 - **[AnySearch](https://github.com/anysearch-ai/anysearch-mcp-server)** - Search across domains, batch queries, and extract web pages
+- **[Publora](https://github.com/publora/mcp-server)** - Draft, schedule and publish posts to ten social networks ([Claude](https://claude.ai/directory/publora))
 </details>
 
 ## 🔒 Security Notice
