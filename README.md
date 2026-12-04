@@ -585,6 +585,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Slatebox](https://github.com/Slatebox/slatebox)** - Open-source team canvas for mind maps, flowcharts and diagrams
 - **[AssetFeed](https://github.com/assetfeed/assetfeed-mcp)** - Market data for crypto, stocks, ETFs, forex and commodities
 - **[Eventtia](https://github.com/Eventtia/connect-mcp-server)** - Manage events, attendees, registrations, check-ins and payments on Eventtia
+- **[Playgama Developer Console](https://github.com/Playgama/developer-cabinet-mcp)** - Publish and manage HTML5 games on Playgama from agents
 </details>
 
 ## 🔒 Security Notice
