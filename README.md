@@ -584,6 +584,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Enform](https://enform.co/docs/mcp)** - Build branded surveys and forms, then read what people answered
 - **[Slatebox](https://github.com/Slatebox/slatebox)** - Open-source team canvas for mind maps, flowcharts and diagrams
 - **[AssetFeed](https://github.com/assetfeed/assetfeed-mcp)** - Market data for crypto, stocks, ETFs, forex and commodities
+- **[Eventtia](https://github.com/Eventtia/connect-mcp-server)** - Manage events, attendees, registrations, check-ins and payments on Eventtia
 </details>
 
 ## 🔒 Security Notice
