@@ -587,6 +587,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Eventtia](https://github.com/Eventtia/connect-mcp-server)** - Manage events, attendees, registrations, check-ins and payments on Eventtia
 - **[Playgama Developer Console](https://github.com/Playgama/developer-cabinet-mcp)** - Publish and manage HTML5 games on Playgama from agents
 - **[Sinqlo](https://sinqlo.com/claude/)** - Design systems and brand kits: logos, colors, fonts, rules
+- **[Arteon Tools](https://arteontools.com/ai-assistants)** - Unit conversion, word counts, readability and WCAG color contrast checks
 </details>
 
 ## 🔒 Security Notice
