@@ -582,6 +582,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[AnySearch](https://github.com/anysearch-ai/anysearch-mcp-server)** - Search across domains, batch queries, and extract web pages
 - **[Publora](https://github.com/publora/mcp-server)** - Draft, schedule and publish posts to ten social networks ([Claude](https://claude.ai/directory/publora))
 - **[Enform](https://enform.co/docs/mcp)** - Build branded surveys and forms, then read what people answered
+- **[Slatebox](https://github.com/Slatebox/slatebox)** - Open-source team canvas for mind maps, flowcharts and diagrams
 </details>
 
 ## 🔒 Security Notice
