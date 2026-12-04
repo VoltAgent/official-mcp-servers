@@ -578,6 +578,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[MemoryRouter](https://memoryrouter.ai/mcp)** - One memory across ChatGPT, Claude and every MCP client
 - **[Kite](https://kite.new/docs/mcp)** - Create and edit editable UI designs in a shared canvas
 - **[SiftingIO](https://sifting.io/integrations/mcp)** - Read-only stock, forex and crypto prices, history and market calendars
+- **[Investboard](https://investboard.com/product/mcp)** - Analyze portfolios and compare changes against your investment plan
 </details>
 
 ## 🔒 Security Notice
