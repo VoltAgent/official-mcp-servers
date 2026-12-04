@@ -181,6 +181,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Brave Search](https://github.com/brave/brave-search-mcp-server)** - Web, local and image search with Brave
 - **[Jina AI](https://github.com/jina-ai/MCP)** - Search, read and embed the web with Jina AI
 - **[You.com](https://github.com/youdotcom-oss/mcp)** - Web search, page contents and research with You.com
+- **[Suprsonic](https://suprsonic.ai/mcp)** - Unified API and MCP server for web search, JS-rendered scraping, screenshots, document extraction, enrichment, and verification
 - **[Wolfram](https://www.wolfram.com/artificial-intelligence/mcp-service/)** - Computation, math and curated knowledge from Wolfram ([Claude](https://claude.com/marketplace/connectors/wolfram))
 - **[CoCounsel](https://www.thomsonreuters.com/en-us/help/cocounsel/legal/integrations/mcp-connector/cocounsel-legal-mcp-connector)** - Legal research with Thomson Reuters CoCounsel
 - **[CourtListener](https://github.com/freelawproject/courtlistener-api-client/blob/main/MCP_README.md)** - Search US court opinions, dockets and judges ([Claude](https://claude.com/marketplace/connectors/courtlistener))
