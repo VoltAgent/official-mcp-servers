@@ -579,6 +579,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Kite](https://kite.new/docs/mcp)** - Create and edit editable UI designs in a shared canvas
 - **[SiftingIO](https://sifting.io/integrations/mcp)** - Read-only stock, forex and crypto prices, history and market calendars
 - **[Investboard](https://investboard.com/product/mcp)** - Analyze portfolios and compare changes against your investment plan
+- **[AnySearch](https://github.com/anysearch-ai/anysearch-mcp-server)** - Search across domains, batch queries, and extract web pages
 </details>
 
 ## 🔒 Security Notice
