@@ -551,8 +551,11 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[looot](https://looot.ai/mcp)** - Remote MCP server to search and call 300+ data providers
 - **[LurkAPI](https://lurkapi.com/docs#claude)** - Public posts, ads and transcripts from 16 social platforms
 - **[Arcmira](https://github.com/arcmira/mcp)** - Search YouTube and podcast transcripts for timestamped quotes and mentions
+- **[leadli.me](https://leadli.me/en/guides/mcp-server)** - Telegram subscriber reports, Meta/TikTok attribution, channel and landing management
 - **[Wiro AI](https://github.com/wiroai/Wiro-MCP)** - Run image, video, audio and LLM models, workflows and agents
 - **[SandBase CLI](https://github.com/sandbaseai/cli)** - Connect AI clients to 2,000+ models via MCP
+- - **[OpenAny](https://github.com/openanysi/openany-mcp)** - B2A marketplace: 3,200+ APIs, 168+ AI models, one MCP
+- **[Sponge](https://sponge.computer/docs/mcp)** - Search, read and annotate your saved articles and PDFs
 - **[ScanMalware](https://github.com/scanmalware/mcp-server)** - Keyless phishing URL scans, AI scam classification and campaign pivots ([Claude](https://claude.ai/directory/scanmalware))
 - **[UberLLM](https://uberllm.dev/docs/mcp)** - Generate images and video, price 500+ AI models, check balance
 - **[IPGeolocation.io](https://github.com/IPGeolocation/ipgeolocation-io-mcp)** - IP geolocation, company details, ASN, network, security and currency data
@@ -571,6 +574,13 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[No Stairs Please](https://nostairsplease.com/mcp)** - Small US live-music venues, specs and booking contacts
 - **[Leadsets](https://www.leadsets.ai/docs/mcp)** - Unlimited B2B Contact Data for AI Agents, Starting from $29/mo
 - **[Yaptake](https://yaptake.com/docs/agents)** - Edit talking-head video by transcript in the Yaptake Mac app
+- **[Glasp](https://glasp.co/mcp)** - Search your saved web, PDF, YouTube and Kindle highlights
+- **[MemoryRouter](https://memoryrouter.ai/mcp)** - One memory across ChatGPT, Claude and every MCP client
+- **[Kite](https://kite.new/docs/mcp)** - Create and edit editable UI designs in a shared canvas
+- **[SiftingIO](https://sifting.io/integrations/mcp)** - Read-only stock, forex and crypto prices, history and market calendars
+- **[Investboard](https://investboard.com/product/mcp)** - Analyze portfolios and compare changes against your investment plan
+- **[AnySearch](https://github.com/anysearch-ai/anysearch-mcp-server)** - Search across domains, batch queries, and extract web pages
+- **[Publora](https://github.com/publora/mcp-server)** - Draft, schedule and publish posts to ten social networks ([Claude](https://claude.ai/directory/publora))
 - **[Enform](https://enform.co/docs/mcp)** - Build branded surveys and forms, then read what people answered
 </details>
 
