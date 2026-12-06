@@ -557,7 +557,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[OpenAny](https://github.com/openanysi/openany-mcp)** - B2A marketplace: 3,200+ APIs, 168+ AI models, one MCP
 - **[Sponge](https://sponge.computer/docs/mcp)** - Search, read and annotate your saved articles and PDFs
 - **[ScanMalware](https://github.com/scanmalware/mcp-server)** - Keyless phishing URL scans, AI scam classification and campaign pivots ([Claude](https://claude.ai/directory/scanmalware))
-- **[UberLLM](https://uberllm.dev/docs/mcp)** - Generate images and video, price 500+ AI models, check balance
+- **[MartLLM](https://martllm.com/docs/mcp?ref=agent:voltagent)** - Make pictures, videos and music, price a request before it runs, check balance (formerly UberLLM)
 - **[IPGeolocation.io](https://github.com/IPGeolocation/ipgeolocation-io-mcp)** - IP geolocation, company details, ASN, network, security and currency data
 - **[AlphaSift](https://github.com/ZhuLinsen/alphasift)** - Multi-market quantitative stock screening with walk-forward validation
 - **[Levea](https://github.com/brajendrak00068/agentic-ai-video-production)** - Autonomous AI video editor with 37 MCP tools
