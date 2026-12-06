@@ -242,6 +242,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Bitwarden](https://github.com/bitwarden/mcp-server)** - Interact with Bitwarden vaults
 - **[CrowdStrike](https://github.com/CrowdStrike/falcon-mcp)** - Connect agents to CrowdStrike Falcon for security operations
 - **[Have I Been Pwned](https://haveibeenpwned.com/Docs/MCP)** - Check breached accounts and passwords with HIBP ([Claude](https://claude.com/marketplace/connectors/have-i-been-pwned))
+- **[PolicyCortex](https://github.com/PolicyCortex/policycortex-mcp)** - Read-only compliance evidence review and SHA3-256 ledger verification for NIST SP 800-53, 800-171, CMMC, and continuous ATO ([Claude](https://claude.ai/directory/connectors/policycortex-evidence-review))
 
 </details>
 
