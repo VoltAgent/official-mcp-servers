@@ -589,6 +589,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Sinqlo](https://sinqlo.com/claude/)** - Design systems and brand kits: logos, colors, fonts, rules
 - **[Arteon Tools](https://arteontools.com/ai-assistants)** - Unit conversion, word counts, readability and WCAG color contrast checks
 - **[SODAX MCP](https://github.com/gosodax/sodax-mcp)** - Live stats and docs for building with the SODAX API
+- **[ColdMemory](https://github.com/ColdStack-dev/coldstack)** - Local-first Markdown and session memory with live file:line citations
 </details>
 
 ## 🔒 Security Notice
