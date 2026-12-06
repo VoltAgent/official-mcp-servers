@@ -593,6 +593,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Viewlify](https://viewlify.app/tiktok-data-api)** - TikTok videos that beat their creator's usual views, by niche
 - **[MimikFlow](https://mimikflow.com/features/mcp)** - Hot leads, multichannel follow-up and booked meetings for sales
 - **[ProWebLook](https://docs.proweblook.com/mcp-server)** - Phone, WhatsApp, email, edge IP and AI visibility APIs
+- **[Free LLM API Hub](https://github.com/pacocartones/free-llm-api-hub/tree/main/packages/mcp)** - Free-tier LLM API providers, limits and OpenAI client configs
 </details>
 
 ## 🔒 Security Notice
