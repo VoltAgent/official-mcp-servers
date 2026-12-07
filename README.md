@@ -488,6 +488,8 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Sociality.io](https://github.com/socialityio/sociality-mcp)** - Social media analytics, post insights and competitor benchmarking
 - **[Poptin](https://developers.poptin.com/docs/mcp)** - Email campaigns, popup analytics, and audience segmentation through hosted OAuth
 
+- **[NameIO](https://getnameio.com/docs/mcp)** - AI visibility (GEO/AEO) and SEO MCP server for tracking ChatGPT/AI answers, Search Console, GA4, keywords, backlinks, and drafting reviewable page fixes
+
 </details>
 
 <details open>
