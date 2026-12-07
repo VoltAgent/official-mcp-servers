@@ -554,7 +554,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[leadli.me](https://leadli.me/en/guides/mcp-server)** - Telegram subscriber reports, Meta/TikTok attribution, channel and landing management
 - **[Wiro AI](https://github.com/wiroai/Wiro-MCP)** - Run image, video, audio and LLM models, workflows and agents
 - **[SandBase CLI](https://github.com/sandbaseai/cli)** - Connect AI clients to 2,000+ models via MCP
-- **[OpenAny](https://github.com/openanysi/openany-mcp)** - B2A marketplace: 3,200+ APIs, 168+ AI models, one MCP
+- **[OpenAny](https://github.com/openanysi/openany-mcp)** - The B2A Gateway: 168+ models, 4,200+ APIs and tools for your agent
 - **[Sponge](https://sponge.computer/docs/mcp)** - Search, read and annotate your saved articles and PDFs
 - **[ScanMalware](https://github.com/scanmalware/mcp-server)** - Keyless phishing URL scans, AI scam classification and campaign pivots ([Claude](https://claude.ai/directory/scanmalware))
 - **[UberLLM](https://uberllm.dev/docs/mcp)** - Generate images and video, price 500+ AI models, check balance
