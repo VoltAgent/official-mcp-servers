@@ -165,6 +165,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Playwright](https://github.com/microsoft/playwright-mcp)** - Browser automation with Playwright
 - **[Scrapfly](https://github.com/scrapfly/scrapfly-mcp)** - Web scraping and data extraction via Scrapfly
 - **[Browser Use](https://docs.browser-use.com/cloud/guides/mcp-server)** - Run browser agents in stealth cloud browsers with Browser Use
+- **[crawlbase/crawlbase-mcp](https://github.com/crawlbase/crawlbase-mcp)** - Web scraping, crawling and anti-bot bypass with Crawlbase
 
 </details>
 
