@@ -499,6 +499,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Teamtailor](https://support.teamtailor.com/en/articles/15842409-connect-an-ai-assistant-to-teamtailor-using-mcp)** - Candidates, jobs and recruiting in Teamtailor ([Claude](https://claude.com/marketplace/connectors/teamtailor))
 - **[Ashby](https://docs.ashbyhq.com/mcp)** - Ashby ATS jobs, candidates and interview data ([Claude](https://claude.com/marketplace/connectors/ashby))
 - **[ZipRecruiter](https://api.ziprecruiter.com/mcp/docs)** - Search jobs and candidates on ZipRecruiter ([Claude](https://claude.com/marketplace/connectors/ziprecruiter))
+- **[Cerulean Jobs](https://ceruleanjobs.com/about/developers/?utm_source=voltagent&utm_medium=referral#the-mcp-server)** - Search luxury jobs, read listings, and find similar roles
 
 </details>
 
