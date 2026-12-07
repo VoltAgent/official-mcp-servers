@@ -241,6 +241,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Snyk](https://github.com/snyk/studio-mcp)** - Snyk security scanning inside agentic workflows
 - **[Bitwarden](https://github.com/bitwarden/mcp-server)** - Interact with Bitwarden vaults
 - **[CrowdStrike](https://github.com/CrowdStrike/falcon-mcp)** - Connect agents to CrowdStrike Falcon for security operations
+- **[Estreat NDPA Reference](https://github.com/NijTeck/estreat-ndpa-mcp)** - Zero-dependency, read-only Nigeria NDPA 2023 breach deadline calculator and GAID 2025 Schedule 2 CAR compliance checklist ([Claude](https://claude.ai/directory/connectors/estreat-ndpa-reference))
 - **[Have I Been Pwned](https://haveibeenpwned.com/Docs/MCP)** - Check breached accounts and passwords with HIBP ([Claude](https://claude.com/marketplace/connectors/have-i-been-pwned))
 
 </details>
