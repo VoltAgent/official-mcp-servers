@@ -316,6 +316,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[CoinGecko](https://docs.coingecko.com/ai-integration/mcp-server)** - Crypto prices, market and onchain data from CoinGecko
 - **[CoinDesk](https://mcp.coindesk.com/)** - Crypto news, indices and market data from CoinDesk ([Claude](https://claude.com/marketplace/connectors/coindesk))
 - **[Mastercard](https://developer.mastercard.com/platform/documentation/agent-toolkit/)** - Mastercard developer APIs and agent toolkit
+- **[IMBA Wallet](https://github.com/IMBAwallet/agent-mcp)** - Official MIT MCP server (`https://imbawallet.com/mcp/docs` keyless docs + Ed25519 prepaid spend) for virtual Visa/Mastercard cards, 150+ country travel eSIMs, and ~20,000 digital gift cards funded with USDT/TON/BTC
 - **[Crunchbase](https://data.crunchbase.com/docs/mcp-overview)** - Company, funding and investor data from Crunchbase
 - **[CB Insights](https://claude.com/marketplace/connectors/cb-insights)** - Market intelligence and company research from CB Insights
 - **[Dun & Bradstreet](https://www.dnb.co.uk/solutions/artificial-intelligence/connectors/dnb-mcp.html)** - Dun & Bradstreet company, risk and finance analytics data
