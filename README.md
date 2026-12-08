@@ -594,6 +594,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[MimikFlow](https://mimikflow.com/features/mcp)** - Hot leads, multichannel follow-up and booked meetings for sales
 - **[ProWebLook](https://docs.proweblook.com/mcp-server)** - Phone, WhatsApp, email, edge IP and AI visibility APIs
 - **[Free LLM API Hub](https://github.com/pacocartones/free-llm-api-hub/tree/main/packages/mcp)** - Free-tier LLM API providers, limits and OpenAI client configs
+- **[Graviola](https://graviola.dev/docs/connect-your-ai)** - Professional profile search for recruiting and B2B prospect outreach
 </details>
 
 ## 🔒 Security Notice
