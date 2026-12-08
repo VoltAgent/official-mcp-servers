@@ -149,6 +149,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 
 - **[trycua/cua](https://github.com/trycua/cua)** - Infrastructure for computer-use agents
 - **[Skyvern-AI/skyvern](https://github.com/Skyvern-AI/skyvern)** - Automate browser workflows with LLMs and computer vision
+- **[StaticBox](https://github.com/staticbox-co/staticbox)** - Always-on desktop Chrome on a fixed US home IP for AI agents via remote Streamable HTTP MCP (`https://staticbox.co/mcp`), with persistent logins, password/2FA vault, live takeover, and x402 USDC payments.
 - **[browserbase/mcp-server-browserbase](https://github.com/browserbase/mcp-server-browserbase)** - Cloud browser sessions and automation with Browserbase
 - **[brightdata/brightdata-mcp](https://github.com/brightdata/brightdata-mcp)** - Web access, scraping and unblocking with Bright Data
 - **[hyperbrowserai/mcp](https://github.com/hyperbrowserai/mcp)** - Scrape, crawl and automate browsers with Hyperbrowser
