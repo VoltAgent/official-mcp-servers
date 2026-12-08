@@ -165,6 +165,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Playwright](https://github.com/microsoft/playwright-mcp)** - Browser automation with Playwright
 - **[Scrapfly](https://github.com/scrapfly/scrapfly-mcp)** - Web scraping and data extraction via Scrapfly
 - **[Browser Use](https://docs.browser-use.com/cloud/guides/mcp-server)** - Run browser agents in stealth cloud browsers with Browser Use
+- **[crawlbase/crawlbase-mcp](https://github.com/crawlbase/crawlbase-mcp)** - Web scraping, crawling and anti-bot bypass with Crawlbase
 
 </details>
 
@@ -594,6 +595,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[MimikFlow](https://mimikflow.com/features/mcp)** - Hot leads, multichannel follow-up and booked meetings for sales
 - **[ProWebLook](https://docs.proweblook.com/mcp-server)** - Phone, WhatsApp, email, edge IP and AI visibility APIs
 - **[Free LLM API Hub](https://github.com/pacocartones/free-llm-api-hub/tree/main/packages/mcp)** - Free-tier LLM API providers, limits and OpenAI client configs
+- **[MCPEmails](https://github.com/Albretsen/MCPEmails)** - Your own Gmail, Outlook or IMAP mailbox in any client
 - **[Scavenger Security Labs](https://api.leanupjs.org/)** - Pay-per-call EVM hook and Solana SPL security audits
 </details>
 
