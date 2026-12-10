@@ -494,6 +494,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 <details open>
 <summary><h3 style="display:inline">HR and Recruiting</h3></summary>
 
+- **[CareerBoom](https://github.com/careerboomAI/careerboom-mcp)** - Official hosted MCP server to search jobs, tailor ATS resumes and cover letters, track applications, and run Auto Apply ([Docs](https://careerboom.ai/en/us/features/mcp-connect))
 - **[Indeed](https://docs.indeed.com/mcp)** - Search jobs and manage hiring on Indeed ([Claude](https://claude.com/marketplace/connectors/indeed))
 - **[Upwork](https://www.upwork.com/ai/mcp)** - Find freelancers and manage work on Upwork ([Claude](https://claude.com/marketplace/connectors/upwork))
 - **[Workable](https://workable.readme.io/reference/workable-mcp-server)** - Jobs, candidates and hiring pipeline in Workable ([Claude](https://claude.com/marketplace/connectors/workable))
