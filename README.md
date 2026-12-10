@@ -543,7 +543,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[agent-qa](https://github.com/vostride/agent-qa)** - Natural-language web/mobile QA with advanced memidex memory and self-improvement
 - **[Docsy](https://docsy.remcp.site/docs)** - Read-only versioned developer documentation with original source links
 - **[UI Verify](https://uiverify.ai/docs/visual-testing-mcp-server)** - Visual regression diffs and baseline review for coding agents
-- **[Flowmingo](https://flowmingo.ai/integration/mcp)** - Free AI Interviewer for recruiters: jobs, candidates, scored interviews
+- **[Flowmingo](https://flowmingo.ai/integration/mcp)** - AI hiring platform with a Free Forever Plan: jobs, candidates, scored interviews
 - **[Oh My Android](https://github.com/ateymoori/oh-my-android)** - Drive Android emulators and phones from AI agents
 - **[BestPrice](https://github.com/TheBestCo/bestprice-mcp)** - Greek price comparison: products, live shop offers and price history
 - **[npmscan](https://github.com/salemalem/npmscan-mcp-plugin)** - Audit npm packages for malware before agents install them
