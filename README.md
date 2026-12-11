@@ -380,6 +380,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Kling AI Global Plugin](https://github.com/klingai-tech/claude-plugin)** - Generate images and videos; track tasks using global accounts
 - **[Kling AI China Plugin](https://github.com/klingai-tech/claude-plugin-cn)** - Generate images and videos; track tasks using China-region accounts ([OpenClaw Plugin](https://github.com/klingai-dev/openclaw-plugin))
 - **[Kling AI (Global & China)](https://kling.ai/app/mcp/guide)** - Official OAuth image and video generation MCP
+- **[HyperFrames by HeyGen](https://hyperframes.heygen.com/guides/mcp)** - Make, edit and render MP4 videos as HTML compositions ([Claude](https://claude.com/marketplace/connectors/hyperframes))
 
 </details>
 
