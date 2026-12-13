@@ -12,7 +12,7 @@
 **No unofficial forks, no abandoned projects, just servers you can trust.**
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Servers Count](https://img.shields.io/badge/MCP%20Servers-485-blue?style=flat-square)
+![Servers Count](https://img.shields.io/badge/MCP%20Servers-486-blue?style=flat-square)
 ![Last Update](https://img.shields.io/github/last-commit/VoltAgent/official-mcp-servers?label=Last%20update&style=flat-square)
 [![Discord](https://img.shields.io/discord/1361559153780195478.svg?label=&logo=discord&logoColor=ffffff&color=7389D8&labelColor=6A7EC2)](https://s.voltagent.dev/discord)
 
@@ -322,7 +322,6 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Dun & Bradstreet](https://www.dnb.co.uk/solutions/artificial-intelligence/connectors/dnb-mcp.html)** - Dun & Bradstreet company, risk and finance analytics data
 - **[Vanguard](https://advisors.vanguard.com/content/dam/fas/engagement/VanguardAdvisorToolsConnector.pdf)** - Vanguard advisor tools, fund and portfolio data
 - **[ICE Data Services](https://claude.com/marketplace/connectors/ice-data-services)** - ICE fixed income, reference and market data
-- **[Quantus Cloud](https://github.com/STOA-company/quantus-plugins)** - Korean and US stock backtesting, financials, and order cards
 
 </details>
 
@@ -612,6 +611,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[IMBA Wallet](https://github.com/IMBAwallet/agent-mcp)** - Manage prepaid virtual cards, travel eSIMs, and gift cards
 - **[NameIO](https://getnameio.com/docs/mcp)** - Research keywords, backlinks, search rankings, and AI visibility
 - **[Quarry](https://thestoryshack.com/writer-mcp)** - Read manuscripts and develop characters, locations, and lore.
+- **[Quantus Cloud](https://github.com/STOA-company/quantus-plugins)** - Backtest stocks and prepare orders for human confirmation
 </details>
 
 ## 🔒 Security Notice
