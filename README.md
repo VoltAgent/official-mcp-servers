@@ -12,7 +12,7 @@
 **No unofficial forks, no abandoned projects, just servers you can trust.**
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Servers Count](https://img.shields.io/badge/MCP%20Servers-475-blue?style=flat-square)
+![Servers Count](https://img.shields.io/badge/MCP%20Servers-476-blue?style=flat-square)
 ![Last Update](https://img.shields.io/github/last-commit/VoltAgent/official-mcp-servers?label=Last%20update&style=flat-square)
 [![Discord](https://img.shields.io/discord/1361559153780195478.svg?label=&logo=discord&logoColor=ffffff&color=7389D8&labelColor=6A7EC2)](https://s.voltagent.dev/discord)
 
@@ -601,6 +601,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[CarsXE](https://github.com/carsxe/carsxe-mcp-server)** - Vehicle data: VIN and plate decoding, recalls, market values, specs
 - **[Cerulean Jobs](https://ceruleanjobs.com/about/developers/#the-mcp-server)** - Search luxury jobs, read listings, and find similar roles
 - **[VOMO](https://vomo.ai/cli)** - Search and read meeting notes and audio transcripts
+- **[LinkedCamp](https://docs.linkedcamp.com/mcp/overview)** - LinkedIn and email outreach campaigns, inbox, leads, reports
 </details>
 
 ## 🔒 Security Notice
