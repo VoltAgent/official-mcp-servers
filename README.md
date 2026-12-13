@@ -12,7 +12,7 @@
 **No unofficial forks, no abandoned projects, just servers you can trust.**
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Servers Count](https://img.shields.io/badge/MCP%20Servers-467-blue?style=flat-square)
+![Servers Count](https://img.shields.io/badge/MCP%20Servers-489-blue?style=flat-square)
 ![Last Update](https://img.shields.io/github/last-commit/VoltAgent/official-mcp-servers?label=Last%20update&style=flat-square)
 [![Discord](https://img.shields.io/discord/1361559153780195478.svg?label=&logo=discord&logoColor=ffffff&color=7389D8&labelColor=6A7EC2)](https://s.voltagent.dev/discord)
 
@@ -147,6 +147,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 <details open>
 <summary><h3 style="display:inline">Browser Automation and Web Data</h3></summary>
 
+- **[crawlbase/crawlbase-mcp](https://github.com/crawlbase/crawlbase-mcp)** - Web scraping, crawling and anti-bot bypass with Crawlbase
 - **[trycua/cua](https://github.com/trycua/cua)** - Infrastructure for computer-use agents
 - **[Skyvern-AI/skyvern](https://github.com/Skyvern-AI/skyvern)** - Automate browser workflows with LLMs and computer vision
 - **[browserbase/mcp-server-browserbase](https://github.com/browserbase/mcp-server-browserbase)** - Cloud browser sessions and automation with Browserbase
@@ -165,7 +166,6 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Playwright](https://github.com/microsoft/playwright-mcp)** - Browser automation with Playwright
 - **[Scrapfly](https://github.com/scrapfly/scrapfly-mcp)** - Web scraping and data extraction via Scrapfly
 - **[Browser Use](https://docs.browser-use.com/cloud/guides/mcp-server)** - Run browser agents in stealth cloud browsers with Browser Use
-- **[crawlbase/crawlbase-mcp](https://github.com/crawlbase/crawlbase-mcp)** - Web scraping, crawling and anti-bot bypass with Crawlbase
 
 </details>
 
@@ -380,7 +380,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Kling AI Global Plugin](https://github.com/klingai-tech/claude-plugin)** - Generate images and videos; track tasks using global accounts
 - **[Kling AI China Plugin](https://github.com/klingai-tech/claude-plugin-cn)** - Generate images and videos; track tasks using China-region accounts ([OpenClaw Plugin](https://github.com/klingai-dev/openclaw-plugin))
 - **[Kling AI (Global & China)](https://kling.ai/app/mcp/guide)** - Official OAuth image and video generation MCP
-
+- **[HyperFrames by HeyGen](https://hyperframes.heygen.com/guides/mcp)** - Make, edit and render MP4 videos as HTML compositions ([Claude](https://claude.com/marketplace/connectors/hyperframes))
 </details>
 
 <details open>
@@ -543,7 +543,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[agent-qa](https://github.com/vostride/agent-qa)** - Natural-language web/mobile QA with advanced memidex memory and self-improvement
 - **[Docsy](https://docsy.remcp.site/docs)** - Read-only versioned developer documentation with original source links
 - **[UI Verify](https://uiverify.ai/docs/visual-testing-mcp-server)** - Visual regression diffs and baseline review for coding agents
-- **[Flowmingo](https://flowmingo.ai/integration/mcp)** - Free AI Interviewer for recruiters: jobs, candidates, scored interviews
+- **[Flowmingo](https://flowmingo.ai/integration/mcp)** - Manage jobs, candidates, and scored interviews
 - **[Oh My Android](https://github.com/ateymoori/oh-my-android)** - Drive Android emulators and phones from AI agents
 - **[BestPrice](https://github.com/TheBestCo/bestprice-mcp)** - Greek price comparison: products, live shop offers and price history
 - **[npmscan](https://github.com/salemalem/npmscan-mcp-plugin)** - Audit npm packages for malware before agents install them
@@ -596,6 +596,24 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[ProWebLook](https://docs.proweblook.com/mcp-server)** - Phone, WhatsApp, email, edge IP and AI visibility APIs
 - **[Free LLM API Hub](https://github.com/pacocartones/free-llm-api-hub/tree/main/packages/mcp)** - Free-tier LLM API providers, limits and OpenAI client configs
 - **[MCPEmails](https://github.com/Albretsen/MCPEmails)** - Your own Gmail, Outlook or IMAP mailbox in any client
+- **[Mint](https://mcp.mint.gg)** - Generate 3D models, worlds, materials and asset packs
+- **[AllRatesToday Central Bank Rates](https://github.com/AllRates-Today/central-bank-mcp)** - Official exchange rates from central banks and tax authorities
+- **[CarsXE](https://github.com/carsxe/carsxe-mcp-server)** - Vehicle data: VIN and plate decoding, recalls, market values, specs
+- **[Cerulean Jobs](https://ceruleanjobs.com/about/developers/#the-mcp-server)** - Search luxury jobs, read listings, and find similar roles
+- **[VOMO](https://vomo.ai/cli)** - Search and read meeting notes and audio transcripts
+- **[LinkedCamp](https://docs.linkedcamp.com/mcp/overview)** - LinkedIn and email outreach campaigns, inbox, leads, reports
+- **[Rush](https://getrush.ai/docs/concepts/mcp-server/)** - Run cloud agents and receive pull requests or reports
+- **[Floo](https://getfloo.com/docs/guides/mcp)** - Build and run production web apps with Postgres, auth, storage
+- **[RIXL Media Cloud](https://developers.rixl.com/mcp)** - Inspect media uploads, transcoding status, and viewer analytics
+- **[SocialFaktory](https://www.socialfaktory.com/docs/mcp)** - Write, schedule and publish social posts and short videos
+- **[Kleo](https://kleooai.com/video-generation-mcp/)** - Make AI videos, pictures, voiceovers and music from chat
+- **[Tetri](https://tetri.app/features/mcp)** - Track transactions, budgets, taxes, and multi-currency net worth
+- **[IMBA Wallet](https://github.com/IMBAwallet/agent-mcp)** - Manage prepaid virtual cards, travel eSIMs, and gift cards
+- **[NameIO](https://getnameio.com/docs/mcp)** - Research keywords, backlinks, search rankings, and AI visibility
+- **[Quarry](https://thestoryshack.com/writer-mcp)** - Read manuscripts and develop characters, locations, and lore.
+- **[Quantus Cloud](https://github.com/STOA-company/quantus-plugins)** - Backtest stocks and prepare orders for human confirmation
+- **[Graviola](https://graviola.dev/docs/connect-your-ai)** - Search professional profiles and run authorized email outreach
+- **[Shop Nobi](https://github.com/Locusive/shop-nobi-claude-plugin)** - Find products and check prices across US online stores
 - **[Eddocu](https://eddocu.com/llms.txt)** - Public document tools, templates and app links for Eddocu
 </details>
 
