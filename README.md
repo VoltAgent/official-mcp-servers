@@ -12,7 +12,7 @@
 **No unofficial forks, no abandoned projects, just servers you can trust.**
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Servers Count](https://img.shields.io/badge/MCP%20Servers-467-blue?style=flat-square)
+![Servers Count](https://img.shields.io/badge/MCP%20Servers-478-blue?style=flat-square)
 ![Last Update](https://img.shields.io/github/last-commit/VoltAgent/official-mcp-servers?label=Last%20update&style=flat-square)
 [![Discord](https://img.shields.io/discord/1361559153780195478.svg?label=&logo=discord&logoColor=ffffff&color=7389D8&labelColor=6A7EC2)](https://s.voltagent.dev/discord)
 
@@ -380,7 +380,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Kling AI Global Plugin](https://github.com/klingai-tech/claude-plugin)** - Generate images and videos; track tasks using global accounts
 - **[Kling AI China Plugin](https://github.com/klingai-tech/claude-plugin-cn)** - Generate images and videos; track tasks using China-region accounts ([OpenClaw Plugin](https://github.com/klingai-dev/openclaw-plugin))
 - **[Kling AI (Global & China)](https://kling.ai/app/mcp/guide)** - Official OAuth image and video generation MCP
-
+- **[HyperFrames by HeyGen](https://hyperframes.heygen.com/guides/mcp)** - Make, edit and render MP4 videos as HTML compositions ([Claude](https://claude.com/marketplace/connectors/hyperframes))
 </details>
 
 <details open>
@@ -543,7 +543,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[agent-qa](https://github.com/vostride/agent-qa)** - Natural-language web/mobile QA with advanced memidex memory and self-improvement
 - **[Docsy](https://docsy.remcp.site/docs)** - Read-only versioned developer documentation with original source links
 - **[UI Verify](https://uiverify.ai/docs/visual-testing-mcp-server)** - Visual regression diffs and baseline review for coding agents
-- **[Flowmingo](https://flowmingo.ai/integration/mcp)** - Free AI Interviewer for recruiters: jobs, candidates, scored interviews
+- **[Flowmingo](https://flowmingo.ai/integration/mcp)** - Manage jobs, candidates, and scored interviews
 - **[Oh My Android](https://github.com/ateymoori/oh-my-android)** - Drive Android emulators and phones from AI agents
 - **[BestPrice](https://github.com/TheBestCo/bestprice-mcp)** - Greek price comparison: products, live shop offers and price history
 - **[npmscan](https://github.com/salemalem/npmscan-mcp-plugin)** - Audit npm packages for malware before agents install them
@@ -596,6 +596,13 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[ProWebLook](https://docs.proweblook.com/mcp-server)** - Phone, WhatsApp, email, edge IP and AI visibility APIs
 - **[Free LLM API Hub](https://github.com/pacocartones/free-llm-api-hub/tree/main/packages/mcp)** - Free-tier LLM API providers, limits and OpenAI client configs
 - **[MCPEmails](https://github.com/Albretsen/MCPEmails)** - Your own Gmail, Outlook or IMAP mailbox in any client
+- **[Mint](https://mcp.mint.gg)** - Generate 3D models, worlds, materials and asset packs
+- **[AllRatesToday Central Bank Rates](https://github.com/AllRates-Today/central-bank-mcp)** - Official exchange rates from central banks and tax authorities
+- **[CarsXE](https://github.com/carsxe/carsxe-mcp-server)** - Vehicle data: VIN and plate decoding, recalls, market values, specs
+- **[Cerulean Jobs](https://ceruleanjobs.com/about/developers/#the-mcp-server)** - Search luxury jobs, read listings, and find similar roles
+- **[VOMO](https://vomo.ai/cli)** - Search and read meeting notes and audio transcripts
+- **[LinkedCamp](https://docs.linkedcamp.com/mcp/overview)** - LinkedIn and email outreach campaigns, inbox, leads, reports
+- **[Rush](https://getrush.ai/docs/concepts/mcp-server/)** - Run cloud agents and receive pull requests or reports
 - **[Floo](https://getfloo.com/docs/guides/mcp)** - Build and run production web apps with Postgres, auth, storage
 </details>
 
