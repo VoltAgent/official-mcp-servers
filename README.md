@@ -12,7 +12,7 @@
 **No unofficial forks, no abandoned projects, just servers you can trust.**
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Servers Count](https://img.shields.io/badge/MCP%20Servers-483-blue?style=flat-square)
+![Servers Count](https://img.shields.io/badge/MCP%20Servers-484-blue?style=flat-square)
 ![Last Update](https://img.shields.io/github/last-commit/VoltAgent/official-mcp-servers?label=Last%20update&style=flat-square)
 [![Discord](https://img.shields.io/discord/1361559153780195478.svg?label=&logo=discord&logoColor=ffffff&color=7389D8&labelColor=6A7EC2)](https://s.voltagent.dev/discord)
 
@@ -609,6 +609,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Kleo](https://kleooai.com/video-generation-mcp/)** - Make AI videos, pictures, voiceovers and music from chat
 - **[Tetri](https://tetri.app/features/mcp)** - Track transactions, budgets, taxes, and multi-currency net worth
 - **[IMBA Wallet](https://github.com/IMBAwallet/agent-mcp)** - Manage prepaid virtual cards, travel eSIMs, and gift cards
+- **[NameIO](https://getnameio.com/docs/mcp)** - Research keywords, backlinks, search rankings, and AI visibility
 </details>
 
 ## 🔒 Security Notice
