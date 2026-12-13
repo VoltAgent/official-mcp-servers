@@ -147,6 +147,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 <details open>
 <summary><h3 style="display:inline">Browser Automation and Web Data</h3></summary>
 
+- **[crawlbase/crawlbase-mcp](https://github.com/crawlbase/crawlbase-mcp)** - Web scraping, crawling and anti-bot bypass with Crawlbase
 - **[trycua/cua](https://github.com/trycua/cua)** - Infrastructure for computer-use agents
 - **[Skyvern-AI/skyvern](https://github.com/Skyvern-AI/skyvern)** - Automate browser workflows with LLMs and computer vision
 - **[browserbase/mcp-server-browserbase](https://github.com/browserbase/mcp-server-browserbase)** - Cloud browser sessions and automation with Browserbase
@@ -165,7 +166,6 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Playwright](https://github.com/microsoft/playwright-mcp)** - Browser automation with Playwright
 - **[Scrapfly](https://github.com/scrapfly/scrapfly-mcp)** - Web scraping and data extraction via Scrapfly
 - **[Browser Use](https://docs.browser-use.com/cloud/guides/mcp-server)** - Run browser agents in stealth cloud browsers with Browser Use
-- **[crawlbase/crawlbase-mcp](https://github.com/crawlbase/crawlbase-mcp)** - Web scraping, crawling and anti-bot bypass with Crawlbase
 
 </details>
 
