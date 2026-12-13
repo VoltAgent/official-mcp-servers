@@ -12,7 +12,7 @@
 **No unofficial forks, no abandoned projects, just servers you can trust.**
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Servers Count](https://img.shields.io/badge/MCP%20Servers-489-blue?style=flat-square)
+![Servers Count](https://img.shields.io/badge/MCP%20Servers-490-blue?style=flat-square)
 ![Last Update](https://img.shields.io/github/last-commit/VoltAgent/official-mcp-servers?label=Last%20update&style=flat-square)
 [![Discord](https://img.shields.io/discord/1361559153780195478.svg?label=&logo=discord&logoColor=ffffff&color=7389D8&labelColor=6A7EC2)](https://s.voltagent.dev/discord)
 
@@ -615,6 +615,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Graviola](https://graviola.dev/docs/connect-your-ai)** - Search professional profiles and run authorized email outreach
 - **[Shop Nobi](https://github.com/Locusive/shop-nobi-claude-plugin)** - Find products and check prices across US online stores
 - **[Eddocu](https://eddocu.com/llms.txt)** - Public document tools, templates and app links for Eddocu
+- **[Lead Scorer](https://lead-scorer.com/mcp-server)** - Score CRM prospects and prepare outreach drafts for review
 </details>
 
 ## 🔒 Security Notice
