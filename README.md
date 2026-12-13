@@ -12,7 +12,7 @@
 **No unofficial forks, no abandoned projects, just servers you can trust.**
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Servers Count](https://img.shields.io/badge/MCP%20Servers-472-blue?style=flat-square)
+![Servers Count](https://img.shields.io/badge/MCP%20Servers-473-blue?style=flat-square)
 ![Last Update](https://img.shields.io/github/last-commit/VoltAgent/official-mcp-servers?label=Last%20update&style=flat-square)
 [![Discord](https://img.shields.io/discord/1361559153780195478.svg?label=&logo=discord&logoColor=ffffff&color=7389D8&labelColor=6A7EC2)](https://s.voltagent.dev/discord)
 
@@ -598,6 +598,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[MCPEmails](https://github.com/Albretsen/MCPEmails)** - Your own Gmail, Outlook or IMAP mailbox in any client
 - **[Mint](https://mcp.mint.gg)** - Generate 3D models, worlds, materials and asset packs
 - **[AllRatesToday Central Bank Rates](https://github.com/AllRates-Today/central-bank-mcp)** - Official exchange rates from central banks and tax authorities
+- **[CarsXE](https://github.com/carsxe/carsxe-mcp-server)** - Vehicle data: VIN and plate decoding, recalls, market values, specs
 </details>
 
 ## 🔒 Security Notice
