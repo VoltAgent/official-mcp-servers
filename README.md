@@ -618,6 +618,10 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Lead Scorer](https://lead-scorer.com/mcp-server)** - Score CRM prospects and prepare outreach drafts for review
 - **[Stock Expert AI Research](https://www.stockexpertai.com/mcp/research)** - Read-only US stock scores, comparisons, screens and earnings dates
 - **[SovSales Radar](https://sovereignsalesswarm.de/connector-hilfe)** - Read German public tenders and supporting evidence
+- **[Forthcast](https://www.forthcast.io/)** - Shopify inventory demand forecasting, reorder points, safety stock, and PO planning ([Claude](https://claude.ai/plugins/id/plugin_01DeapRvA6czVkpw7qm3PeYC?via=directory))
+- **[ForthRoute](https://forthroute.io/)** - Shopify returns triage, exchange retention, and multi-carrier return label diagnostics ([Claude](https://claude.ai/plugins/id/plugin_01VpbCDkRhUUdvs7siAryqzW?via=directory))
+- **[ForthMatch](https://forthmatch.io/)** - Global 3PL fulfillment directory search, RFP matching, and warehouse SLA tracking ([Claude](https://claude.ai/plugins/id/plugin_01XUZ9WAfdTZShAFvqXN54Am?via=directory))
+- **[ForthSource](https://forthsource.io/)** - Factory sourcing, supplier verification, and landed-cost calculations ([Claude](https://claude.ai/plugins/id/plugin_01GQ3LJuNdkxQtPNXvR48hfk?via=directory))
 </details>
 
 ## 🔒 Security Notice
