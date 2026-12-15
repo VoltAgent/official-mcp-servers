@@ -228,6 +228,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Algolia](https://www.algolia.com/doc/guides/model-context-protocol/productivity-mcp)** - Manage Algolia indices, search and analytics
 - **[O'Reilly](https://learning.oreilly.com/apidocs/mcp/content/)** - Search O'Reilly learning content, books and courses ([Claude](https://claude.com/marketplace/connectors/oreilly))
 - **[Base44](https://docs.base44.com/developers/backend/overview/mcp-server)** - Build and manage Base44 apps and backend data ([Claude](https://claude.com/marketplace/connectors/base44))
+- **[ClickHouse/loom](https://github.com/ClickHouse/loom)** - Coding-agent memory linked to code, plus a code index
 
 </details>
 
