@@ -488,6 +488,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Loop Returns](https://docs.loopreturns.com/mcp/overview)** - Manage ecommerce returns and exchanges with Loop
 - **[Sociality.io](https://github.com/socialityio/sociality-mcp)** - Social media analytics, post insights and competitor benchmarking
 - **[Poptin](https://developers.poptin.com/docs/mcp)** - Email campaigns, popup analytics, and audience segmentation through hosted OAuth
+- **[TouchDrop](https://touchdrop.co/)** - Automated direct-mail postcards for Shopify and Klaviyo brands across US, UK, AU, and EU (win-back ROI modeling and campaign previews)
 
 </details>
 
