@@ -618,6 +618,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Lead Scorer](https://lead-scorer.com/mcp-server)** - Score CRM prospects and prepare outreach drafts for review
 - **[Stock Expert AI Research](https://www.stockexpertai.com/mcp/research)** - Read-only US stock scores, comparisons, screens and earnings dates
 - **[SovSales Radar](https://sovereignsalesswarm.de/connector-hilfe)** - Read German public tenders and supporting evidence
+- **[Can](https://can.zeeland.studio/mcp)** - Local-first infinite canvas MCP server for boards and visual notes
 </details>
 
 ## 🔒 Security Notice
