@@ -445,6 +445,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[HubSpot](https://developers.hubspot.com/docs/apps/developer-platform/build-apps/integrate-with-the-remote-hubspot-mcp-server)** - Remote HubSpot MCP server for CRM data ([Claude](https://claude.com/marketplace/connectors/hubspot))
 - **[Attio](https://docs.attio.com/mcp/overview)** - Hosted Attio MCP server for CRM workspace ([Claude](https://claude.com/marketplace/connectors/attio))
 - **[Clay](https://university.clay.com/docs/mcp-settings)** - Clay MCP for prospecting and data enrichment ([Claude](https://claude.com/marketplace/connectors/clay))
+- **[traxy](https://docs.traxy.ai/integrations/ai-clients)** - AI GTM engine for B2B teams with remote OAuth MCP server (`https://api.traxy.ai/api/v1/mcp`) and npm package (`npx -y traxy-mcp`) for ICP prospecting, contact enrichment, and LinkedIn and email outbound campaigns
 - **[Mailchimp](https://mailchimp.com/developer/transactional/guides/how-to-use-mailchimps-transactional-messaging-mcp/)** - Mailchimp Transactional MCP for email templates and sending
 - **[Klaviyo](https://developers.klaviyo.com/en/v2025-04-15/docs/klaviyo_mcp_server)** - Klaviyo MCP for campaigns, profiles, and marketing analytics ([Claude](https://claude.com/marketplace/connectors/klaviyo))
 - **[Bitly](https://dev.bitly.com/bitly-mcp/)** - Hosted Bitly MCP for links, QR codes, analytics ([Claude](https://claude.com/marketplace/connectors/bitly))
