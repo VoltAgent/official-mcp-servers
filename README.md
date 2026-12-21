@@ -639,6 +639,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Fax for Agents](https://github.com/faxforagents/mcp)** - Send and receive faxes with quotes and human approval
 - **[Pasal.id](https://github.com/Aturio/pasal-id-mcp)** - Search Indonesian regulations and Constitutional Court decisions ([Claude](https://claude.ai/directory/pasal-id))
 - **[TranscriptFetch](https://transcriptfetch.com/docs/mcp)** - YouTube, TikTok and Instagram video transcripts with timestamps ([Claude](https://claude.ai/directory/transcriptfetch))
+- **[Agnost AI](https://docs.agnost.ai/agnost-mcp-server)** - Query agent conversations, tool failures, patterns and evals
 </details>
 
 ## 🔒 Security Notice
