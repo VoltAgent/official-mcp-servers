@@ -649,7 +649,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Cublet](https://github.com/Undertone0809/Cublet)** - Standalone Rust MCP server for macOS disk diagnostics and cleanup
 - **[Memos](https://memos.day/docs/integrations/mcp/)** - Personal notebook MCP server for thoughts, photos, and voice notes
 - **[Fontsona](https://fontsona.ai/docs/)** - Apply licensed fonts, type presets, and multilingual CSS
-- **[Sprites](https://github.com/sprites-ai/ads-mcp-servers)** - Run and optimize ads on seven platforms from AI assistants
+- **[Sprites](https://www.sprites.ai/mcp)** - Run and optimize ads on seven platforms from AI assistants
 </details>
 
 ## 🔒 Security Notice
