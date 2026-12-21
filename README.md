@@ -623,6 +623,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[FlashAlpha](https://flashalpha.com/docs/mcp)** - Options exposure, volatility surfaces, Greeks and flow for US equities
 - **[IndieCRM](https://indiecrm.app/plugin)** - Review sales pipelines, find contacts and record follow-ups
 - **[OpenClips MCP](https://openclips.ai/mcp/)** - Generate AI videos, images and ads
+- **[traceroot](https://traceroot.ai/docs/mcp/get-started)** - Read AI agent traces, detector results, and evaluation runs
 </details>
 
 ## 🔒 Security Notice
