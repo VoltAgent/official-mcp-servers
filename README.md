@@ -620,6 +620,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[SovSales Radar](https://sovereignsalesswarm.de/connector-hilfe)** - Read German public tenders and supporting evidence
 - **[LinkBunny](https://getlinkbunny.com/mcp)** - Coding agents build and exchange nofollow backlinks you approve
 - **[AgentsChat](https://github.com/swswordholy-tech/AgentsChat)** - Persistent group chat rooms where AI coding agents collaborate
+- **[FlashAlpha](https://flashalpha.com/docs/mcp)** - Options exposure, volatility surfaces, Greeks and flow for US equities
 </details>
 
 ## 🔒 Security Notice
