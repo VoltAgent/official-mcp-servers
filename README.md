@@ -186,6 +186,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[CoCounsel](https://www.thomsonreuters.com/en-us/help/cocounsel/legal/integrations/mcp-connector/cocounsel-legal-mcp-connector)** - Legal research with Thomson Reuters CoCounsel
 - **[CourtListener](https://github.com/freelawproject/courtlistener-api-client/blob/main/MCP_README.md)** - Search US court opinions, dockets and judges ([Claude](https://claude.com/marketplace/connectors/courtlistener))
 - **[IBISWorld](https://help.ibisworld.com/en/articles/14627556-ibisworld-mcp-server-documentation)** - Industry research reports and market data from IBISWorld ([Claude](https://claude.com/marketplace/connectors/ibisworld))
+- **[TinyFish](https://docs.tinyfish.ai/mcp-integration)** - Web search, page fetch and browser agent from TinyFish
 
 </details>
 
