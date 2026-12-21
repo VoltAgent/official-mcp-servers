@@ -634,6 +634,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Knovum](https://github.com/madebyzan/knovum)** - Local-first knowledge base serving cited passages over loopback MCP
 - **[tday.com](https://docs.tday.com/coding-agents)** - Coding agent records narrated demo videos of your app
 - **[Peeve](https://docs.peeve.ai/mcp/overview)** - Work Peeve support hand-offs, customers, leads and connectors
+- **[NXTL eSIM MCP](https://nxtlsim.com/mcp/)** - Travel eSIM rates, trip data estimates and device checks
 </details>
 
 ## 🔒 Security Notice
