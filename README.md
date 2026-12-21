@@ -507,6 +507,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Ashby](https://docs.ashbyhq.com/mcp)** - Ashby ATS jobs, candidates and interview data ([Claude](https://claude.com/marketplace/connectors/ashby))
 - **[ZipRecruiter](https://api.ziprecruiter.com/mcp/docs)** - Search jobs and candidates on ZipRecruiter ([Claude](https://claude.com/marketplace/connectors/ziprecruiter))
 - **[Jobicy](https://github.com/Jobicy/remote-jobs-mcp-server)** - Search remote jobs, salaries and companies; no API key
+- **[beBee](https://github.com/jcamara-oink/bebee-mcp-docs)** - Global jobs, salaries, skill premiums and city purchasing power
 
 </details>
 
