@@ -489,6 +489,8 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Sociality.io](https://github.com/socialityio/sociality-mcp)** - Social media analytics, post insights and competitor benchmarking
 - **[Poptin](https://developers.poptin.com/docs/mcp)** - Email campaigns, popup analytics, and audience segmentation through hosted OAuth
 
+- **[SupaSEO](https://github.com/Learnmore-smart/supaseo-mcp)** - Free open-source GEO/SEO technical audit MCP server: check 16 AI crawlers in robots.txt, llms.txt, sitemaps, and SSR meta/JSON-LD/page structure locally, plus optional SupaSEO cloud GEO tools.
+
 </details>
 
 <details open>
