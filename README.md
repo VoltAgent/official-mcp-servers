@@ -631,6 +631,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[DexTrading](https://dextrading.com/mcp)** - Read-only on-chain trader rankings, wallet report cards, smart-money buys
 - **[Can](https://can.zeeland.studio/mcp)** - Local-first infinite canvas MCP server for boards and visual notes
 - **[Revenue Scout](https://revenuescout.ai/product/agents)** - Vetted social media leads, original sources, and reviewed next steps
+- **[Knovum](https://github.com/madebyzan/knovum)** - Local-first knowledge base serving cited passages over loopback MCP
 </details>
 
 ## 🔒 Security Notice
