@@ -637,6 +637,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[NXTL eSIM MCP](https://nxtlsim.com/mcp/)** - Travel eSIM rates, trip data estimates and device checks
 - **[Autotouch AI](https://www.autotouch.ai/docs/api/connect-chatgpt-claude)** - AI sales engagement: research tables, enrichment, multichannel sequences, tasks
 - **[Fax for Agents](https://github.com/faxforagents/mcp)** - Send and receive faxes with quotes and human approval
+- **[Pasal.id](https://github.com/Aturio/pasal-id-mcp)** - Search Indonesian regulations and Constitutional Court decisions ([Claude](https://claude.ai/directory/pasal-id))
 </details>
 
 ## 🔒 Security Notice
