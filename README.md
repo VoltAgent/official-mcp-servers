@@ -618,6 +618,16 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Lead Scorer](https://lead-scorer.com/mcp-server)** - Score CRM prospects and prepare outreach drafts for review
 - **[Stock Expert AI Research](https://www.stockexpertai.com/mcp/research)** - Read-only US stock scores, comparisons, screens and earnings dates
 - **[SovSales Radar](https://sovereignsalesswarm.de/connector-hilfe)** - Read German public tenders and supporting evidence
+- **[LinkBunny](https://getlinkbunny.com/mcp)** - Coding agents build and exchange nofollow backlinks you approve
+- **[AgentsChat](https://github.com/swswordholy-tech/AgentsChat)** - Persistent group chat rooms where AI coding agents collaborate
+- **[FlashAlpha](https://flashalpha.com/docs/mcp)** - Options exposure, volatility surfaces, Greeks and flow for US equities
+- **[IndieCRM](https://indiecrm.app/plugin)** - Review sales pipelines, find contacts and record follow-ups
+- **[OpenClips MCP](https://openclips.ai/mcp/)** - Generate AI videos, images and ads
+- **[traceroot](https://traceroot.ai/docs/mcp/get-started)** - Read AI agent traces, detector results, and evaluation runs
+- **[Appy Smart Links](https://appy.to/docs/mcp)** - Manage device-aware campaign links and read click analytics
+- **[CalculatorLib](https://calculatorlib.com/mcp/docs)** - Search and run 8,000+ calculators, unit conversions, math solver
+- **[Moltskin Browser](https://github.com/yushui2022/Moltskin-Browser)** - Control isolated local Chromium profiles for multi-user web testing
+- **[The Face Report](https://thefacereport.com/plugin)** - Classify face shapes, recommend hairstyles, and query facial statistics
 - **[DexTrading](https://dextrading.com/mcp)** - Read-only on-chain trader rankings, wallet report cards, smart-money buys
 </details>
 
