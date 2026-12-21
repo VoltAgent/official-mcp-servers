@@ -12,7 +12,7 @@
 **No unofficial forks, no abandoned projects, just servers you can trust.**
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Servers Count](https://img.shields.io/badge/MCP%20Servers-492-blue?style=flat-square)
+![Servers Count](https://img.shields.io/badge/MCP%20Servers-514-blue?style=flat-square)
 ![Last Update](https://img.shields.io/github/last-commit/VoltAgent/official-mcp-servers?label=Last%20update&style=flat-square)
 [![Discord](https://img.shields.io/discord/1361559153780195478.svg?label=&logo=discord&logoColor=ffffff&color=7389D8&labelColor=6A7EC2)](https://s.voltagent.dev/discord)
 
@@ -69,6 +69,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Radar](https://github.com/skyhook-io/radar)** - Inspect, troubleshoot and operate Kubernetes clusters
 - **[Render](https://render.com/docs/mcp-server)** - Deploy and manage services, databases and environments on Render ([Claude](https://claude.com/marketplace/connectors/render))
 - **[Buddy](https://buddy.works/docs/ai-agents/mcp)** - Run pipelines, manage sandboxes and read logs in Buddy
+- **[Depot](https://depot.dev/docs/mcp)** - Investigate failed builds and CI runs on Depot
 
 </details>
 
@@ -186,6 +187,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[CoCounsel](https://www.thomsonreuters.com/en-us/help/cocounsel/legal/integrations/mcp-connector/cocounsel-legal-mcp-connector)** - Legal research with Thomson Reuters CoCounsel
 - **[CourtListener](https://github.com/freelawproject/courtlistener-api-client/blob/main/MCP_README.md)** - Search US court opinions, dockets and judges ([Claude](https://claude.com/marketplace/connectors/courtlistener))
 - **[IBISWorld](https://help.ibisworld.com/en/articles/14627556-ibisworld-mcp-server-documentation)** - Industry research reports and market data from IBISWorld ([Claude](https://claude.com/marketplace/connectors/ibisworld))
+- **[TinyFish](https://docs.tinyfish.ai/mcp-integration)** - Web search, page fetch and browser agent from TinyFish
 
 </details>
 
@@ -228,6 +230,8 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Algolia](https://www.algolia.com/doc/guides/model-context-protocol/productivity-mcp)** - Manage Algolia indices, search and analytics
 - **[O'Reilly](https://learning.oreilly.com/apidocs/mcp/content/)** - Search O'Reilly learning content, books and courses ([Claude](https://claude.com/marketplace/connectors/oreilly))
 - **[Base44](https://docs.base44.com/developers/backend/overview/mcp-server)** - Build and manage Base44 apps and backend data ([Claude](https://claude.com/marketplace/connectors/base44))
+- **[ClickHouse/loom](https://github.com/ClickHouse/loom)** - Coding-agent memory linked to code, plus a code index
+- **[TestMu Embody](https://github.com/LambdaTest/embody)** - Lease real phones, Macs and Linux desktops to agents
 
 </details>
 
@@ -343,6 +347,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[MailerSend](https://developers.mailersend.com/mcp)** - Send transactional email and SMS, manage domains
 - **[RingCentral](https://mcp.labs.ringcentral.com/docs/servers/ringex-chat/)** - RingCentral team messaging, chats and posts
 - **[OneSignal](https://documentation.onesignal.com/docs/en/model-context-protocol)** - Users, messaging and delivery stats in OneSignal ([Claude](https://claude.com/marketplace/connectors/onesignal))
+- **[textbee/textbee-mcp](https://github.com/textbee/textbee-mcp)** - Send and read SMS through your own Android phone
 
 </details>
 
@@ -381,6 +386,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Kling AI China Plugin](https://github.com/klingai-tech/claude-plugin-cn)** - Generate images and videos; track tasks using China-region accounts ([OpenClaw Plugin](https://github.com/klingai-dev/openclaw-plugin))
 - **[Kling AI (Global & China)](https://kling.ai/app/mcp/guide)** - Official OAuth image and video generation MCP
 - **[HyperFrames by HeyGen](https://hyperframes.heygen.com/guides/mcp)** - Make, edit and render MP4 videos as HTML compositions ([Claude](https://claude.com/marketplace/connectors/hyperframes))
+- **[Magic Hour](https://github.com/magichourhq/magic-hour-mcp)** - Generate and edit AI video, images, and audio
 </details>
 
 <details open>
@@ -548,7 +554,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[BestPrice](https://github.com/TheBestCo/bestprice-mcp)** - Greek price comparison: products, live shop offers and price history
 - **[npmscan](https://github.com/salemalem/npmscan-mcp-plugin)** - Audit npm packages for malware before agents install them
 - **[Keenable](https://github.com/keenableai/keenable-mcp)** - Keyless web search and page fetching with Keenable
-- **[Datacircle](https://datacircle.dev/docs/mcp)** - Find the best GTM APIs.
+- **[infracircle](https://infracircle.dev/docs/mcp)** - Find the best bare metal servers across thousands of providers
 - **[looot](https://looot.ai/mcp)** - Remote MCP server to search and call 300+ data providers
 - **[LurkAPI](https://lurkapi.com/docs#claude)** - Public posts, ads and transcripts from 16 social platforms
 - **[Arcmira](https://github.com/arcmira/mcp)** - Search YouTube and podcast transcripts for timestamped quotes and mentions
@@ -618,6 +624,30 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Lead Scorer](https://lead-scorer.com/mcp-server)** - Score CRM prospects and prepare outreach drafts for review
 - **[Stock Expert AI Research](https://www.stockexpertai.com/mcp/research)** - Read-only US stock scores, comparisons, screens and earnings dates
 - **[SovSales Radar](https://sovereignsalesswarm.de/connector-hilfe)** - Read German public tenders and supporting evidence
+- **[LinkBunny](https://getlinkbunny.com/mcp)** - Coding agents build and exchange nofollow backlinks you approve
+- **[AgentsChat](https://github.com/swswordholy-tech/AgentsChat)** - Persistent group chat rooms where AI coding agents collaborate
+- **[FlashAlpha](https://flashalpha.com/docs/mcp)** - Options exposure, volatility surfaces, Greeks and flow for US equities
+- **[IndieCRM](https://indiecrm.app/plugin)** - Review sales pipelines, find contacts and record follow-ups
+- **[OpenClips MCP](https://openclips.ai/mcp/)** - Generate AI videos, images and ads
+- **[traceroot](https://traceroot.ai/docs/mcp/get-started)** - Read AI agent traces, detector results, and evaluation runs
+- **[Appy Smart Links](https://appy.to/docs/mcp)** - Manage device-aware campaign links and read click analytics
+- **[CalculatorLib](https://calculatorlib.com/mcp/docs)** - Search and run 8,000+ calculators, unit conversions, math solver
+- **[Moltskin Browser](https://github.com/yushui2022/Moltskin-Browser)** - Control isolated local Chromium profiles for multi-user web testing
+- **[The Face Report](https://thefacereport.com/plugin)** - Classify face shapes, recommend hairstyles, and query facial statistics
+- **[DexTrading](https://dextrading.com/mcp)** - Read-only on-chain trader rankings, wallet report cards, smart-money buys
+- **[Can](https://can.zeeland.studio/mcp)** - Local-first infinite canvas MCP server for boards and visual notes
+- **[Revenue Scout](https://revenuescout.ai/product/agents)** - Vetted social media leads, original sources, and reviewed next steps
+- **[Knovum](https://github.com/madebyzan/knovum)** - Local-first knowledge base serving cited passages over loopback MCP
+- **[tday.com](https://docs.tday.com/coding-agents)** - Coding agent records narrated demo videos of your app
+- **[Peeve](https://docs.peeve.ai/mcp/overview)** - Work Peeve support hand-offs, customers, leads and connectors
+- **[NXTL eSIM MCP](https://nxtlsim.com/mcp/)** - Travel eSIM rates, trip data estimates and device checks
+- **[Autotouch AI](https://www.autotouch.ai/docs/api/connect-chatgpt-claude)** - AI sales engagement: research tables, enrichment, multichannel sequences, tasks
+- **[Fax for Agents](https://github.com/faxforagents/mcp)** - Send and receive faxes with quotes and human approval
+- **[Pasal.id](https://github.com/Aturio/pasal-id-mcp)** - Search Indonesian regulations and Constitutional Court decisions ([Claude](https://claude.ai/directory/pasal-id))
+- **[TranscriptFetch](https://transcriptfetch.com/docs/mcp)** - YouTube, TikTok and Instagram video transcripts with timestamps ([Claude](https://claude.ai/directory/transcriptfetch))
+- **[Agnost AI](https://docs.agnost.ai/agnost-mcp-server)** - Query agent conversations, tool failures, patterns and evals
+- **[Cublet](https://github.com/Undertone0809/Cublet)** - Standalone Rust MCP server for macOS disk diagnostics and cleanup
+- **[Memos](https://memos.day/docs/integrations/mcp/)** - Personal notebook MCP server for thoughts, photos, and voice notes
 - **[Fontsona](https://fontsona.ai/docs/)** - Apply licensed fonts, type presets, and multilingual CSS
 </details>
 
