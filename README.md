@@ -633,6 +633,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Revenue Scout](https://revenuescout.ai/product/agents)** - Vetted social media leads, original sources, and reviewed next steps
 - **[Knovum](https://github.com/madebyzan/knovum)** - Local-first knowledge base serving cited passages over loopback MCP
 - **[tday.com](https://docs.tday.com/coding-agents)** - Coding agent records narrated demo videos of your app
+- **[Peeve](https://docs.peeve.ai/mcp/overview)** - Work Peeve support hand-offs, customers, leads and connectors
 </details>
 
 ## 🔒 Security Notice
