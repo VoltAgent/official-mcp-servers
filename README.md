@@ -626,6 +626,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[traceroot](https://traceroot.ai/docs/mcp/get-started)** - Read AI agent traces, detector results, and evaluation runs
 - **[Appy Smart Links](https://appy.to/docs/mcp)** - Manage device-aware campaign links and read click analytics
 - **[CalculatorLib](https://calculatorlib.com/mcp/docs)** - Search and run 8,000+ calculators, unit conversions, math solver
+- **[Moltskin Browser](https://github.com/yushui2022/Moltskin-Browser)** - Control isolated local Chromium profiles for multi-user web testing
 </details>
 
 ## 🔒 Security Notice
