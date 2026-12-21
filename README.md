@@ -629,6 +629,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Moltskin Browser](https://github.com/yushui2022/Moltskin-Browser)** - Control isolated local Chromium profiles for multi-user web testing
 - **[The Face Report](https://thefacereport.com/plugin)** - Classify face shapes, recommend hairstyles, and query facial statistics
 - **[DexTrading](https://dextrading.com/mcp)** - Read-only on-chain trader rankings, wallet report cards, smart-money buys
+- **[Can](https://can.zeeland.studio/mcp)** - Local-first infinite canvas MCP server for boards and visual notes
 </details>
 
 ## 🔒 Security Notice
