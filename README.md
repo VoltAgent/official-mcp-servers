@@ -630,6 +630,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[The Face Report](https://thefacereport.com/plugin)** - Classify face shapes, recommend hairstyles, and query facial statistics
 - **[DexTrading](https://dextrading.com/mcp)** - Read-only on-chain trader rankings, wallet report cards, smart-money buys
 - **[Can](https://can.zeeland.studio/mcp)** - Local-first infinite canvas MCP server for boards and visual notes
+- **[Revenue Scout](https://revenuescout.ai/product/agents)** - Vetted social media leads, original sources, and reviewed next steps
 </details>
 
 ## 🔒 Security Notice
