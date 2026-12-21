@@ -625,6 +625,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[OpenClips MCP](https://openclips.ai/mcp/)** - Generate AI videos, images and ads
 - **[traceroot](https://traceroot.ai/docs/mcp/get-started)** - Read AI agent traces, detector results, and evaluation runs
 - **[Appy Smart Links](https://appy.to/docs/mcp)** - Manage device-aware campaign links and read click analytics
+- **[CalculatorLib](https://calculatorlib.com/mcp/docs)** - Search and run 8,000+ calculators, unit conversions, math solver
 </details>
 
 ## 🔒 Security Notice
