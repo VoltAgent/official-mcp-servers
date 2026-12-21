@@ -648,6 +648,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Agnost AI](https://docs.agnost.ai/agnost-mcp-server)** - Query agent conversations, tool failures, patterns and evals
 - **[Cublet](https://github.com/Undertone0809/Cublet)** - Standalone Rust MCP server for macOS disk diagnostics and cleanup
 - **[Memos](https://memos.day/docs/integrations/mcp/)** - Personal notebook MCP server for thoughts, photos, and voice notes
+- **[Fontsona](https://fontsona.ai/docs/)** - Apply licensed fonts, type presets, and multilingual CSS
 </details>
 
 ## 🔒 Security Notice
