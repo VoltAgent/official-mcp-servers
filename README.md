@@ -642,6 +642,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Pasal.id](https://github.com/Aturio/pasal-id-mcp)** - Search Indonesian regulations and Constitutional Court decisions ([Claude](https://claude.ai/directory/pasal-id))
 - **[TranscriptFetch](https://transcriptfetch.com/docs/mcp)** - YouTube, TikTok and Instagram video transcripts with timestamps ([Claude](https://claude.ai/directory/transcriptfetch))
 - **[Agnost AI](https://docs.agnost.ai/agnost-mcp-server)** - Query agent conversations, tool failures, patterns and evals
+- **[Cublet](https://github.com/Undertone0809/Cublet)** - Standalone Rust MCP server for macOS disk diagnostics and cleanup
 </details>
 
 ## 🔒 Security Notice
