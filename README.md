@@ -494,7 +494,6 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Loop Returns](https://docs.loopreturns.com/mcp/overview)** - Manage ecommerce returns and exchanges with Loop
 - **[Sociality.io](https://github.com/socialityio/sociality-mcp)** - Social media analytics, post insights and competitor benchmarking
 - **[Poptin](https://developers.poptin.com/docs/mcp)** - Email campaigns, popup analytics, and audience segmentation through hosted OAuth
-- **[traxy](https://docs.traxy.ai/integrations/ai-clients)** - AI GTM engine for B2B teams with remote OAuth MCP server (`https://api.traxy.ai/api/v1/mcp`) and npm package (`npx -y traxy-mcp`) for ICP prospecting, contact enrichment, and LinkedIn and email outbound campaigns
 
 </details>
 
@@ -653,6 +652,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Fontsona](https://fontsona.ai/docs/)** - Apply licensed fonts, type presets, and multilingual CSS
 - **[Sprites](https://www.sprites.ai/mcp)** - Run and optimize ads on seven platforms from AI assistants
 - **[Constructable](https://constructable.ai/api-docs/mcp)** - Read and update construction RFIs, submittals, drawings and daily logs
+- **[traxy](https://docs.traxy.ai/integrations/ai-clients)** - AI GTM engine for B2B prospecting, enrichment and outbound
 </details>
 
 ## 🔒 Security Notice
