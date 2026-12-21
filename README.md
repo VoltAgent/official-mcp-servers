@@ -622,6 +622,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[AgentsChat](https://github.com/swswordholy-tech/AgentsChat)** - Persistent group chat rooms where AI coding agents collaborate
 - **[FlashAlpha](https://flashalpha.com/docs/mcp)** - Options exposure, volatility surfaces, Greeks and flow for US equities
 - **[IndieCRM](https://indiecrm.app/plugin)** - Review sales pipelines, find contacts and record follow-ups
+- **[OpenClips MCP](https://openclips.ai/mcp/)** - Generate AI videos, images and ads
 </details>
 
 ## 🔒 Security Notice
