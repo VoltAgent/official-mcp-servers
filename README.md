@@ -632,6 +632,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Can](https://can.zeeland.studio/mcp)** - Local-first infinite canvas MCP server for boards and visual notes
 - **[Revenue Scout](https://revenuescout.ai/product/agents)** - Vetted social media leads, original sources, and reviewed next steps
 - **[Knovum](https://github.com/madebyzan/knovum)** - Local-first knowledge base serving cited passages over loopback MCP
+- **[tday.com](https://docs.tday.com/coding-agents)** - Coding agent records narrated demo videos of your app
 </details>
 
 ## 🔒 Security Notice
