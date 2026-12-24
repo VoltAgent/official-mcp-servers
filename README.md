@@ -541,6 +541,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[HutchDB](https://github.com/ExpeditedProjects/hutchdb)** - Shared database for teams and AI agents, over MCP
 - **[Mysocial](https://github.com/mysocialio/mysocial-intelligence)** - Social media intelligence from connected content history and performance.
 - **[NeverApply](https://neverapply.co/features/mcp)** - Search jobs, tailor resumes and apply with your approval
+- **[PSLScore MCP Server](https://github.com/pslscore/pslscore-mcp)** - Free keyless face shape and ratio tools
 - **[ppl](https://withppl.com/agents)** - Personal CRM for AI agents: contacts, notes, reminders, follow-ups ([Repo](https://github.com/ppl-crm/ppl))
 - **[Sourcey](https://github.com/sourcey/mcp-server)** - Find startup offers and inspect Agent Readiness evidence
 - **[PlaceCall](https://github.com/voygr-tech/placecall)** - AI agent places real phone calls to US businesses
