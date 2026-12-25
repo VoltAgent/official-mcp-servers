@@ -476,6 +476,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[AWeber](https://docs.aweber.com/integrations/integrations/aweber-mcp-integration-ai-powered-email-marketing-management)** - Email lists, subscribers and campaigns in AWeber
 - **[Jasper](https://developers.jasper.ai/docs/jasper-mcp-server)** - Generate on-brand marketing content with Jasper ([Claude](https://claude.com/marketplace/connectors/jasper))
 - **[Omnisend](https://api-docs.omnisend.com/reference/mcp-server-v2)** - Ecommerce email and SMS marketing in Omnisend
+- **[LiveShoply](https://liveshoply.app/blog/liveshoply-remote-mcp-server-for-ai-assistants/)** - Shopify live shopping plans, viewer-minute calculator, 19-app comparisons and FAQs (`https://liveshoply.app/mcp`)
 - **[Meltwater](https://claude.com/marketplace/connectors/meltwater)** - Media monitoring and social listening from Meltwater
 - **[SE Ranking](https://seranking.com/api/integrations/mcp/)** - SEO rankings, keywords and backlinks from SE Ranking
 - **[Livestorm](https://developers.livestorm.co/docs/model-context-protocol-mcp)** - Webinars, events and registrants in Livestorm ([Claude](https://claude.com/marketplace/connectors/livestorm))
