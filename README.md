@@ -326,6 +326,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Dun & Bradstreet](https://www.dnb.co.uk/solutions/artificial-intelligence/connectors/dnb-mcp.html)** - Dun & Bradstreet company, risk and finance analytics data
 - **[Vanguard](https://advisors.vanguard.com/content/dam/fas/engagement/VanguardAdvisorToolsConnector.pdf)** - Vanguard advisor tools, fund and portfolio data
 - **[ICE Data Services](https://claude.com/marketplace/connectors/ice-data-services)** - ICE fixed income, reference and market data
+- **[B2B E-Invoice & Compliance API](https://github.com/xiaomo945/b2b-einvoice-compliance-api-sdk)** - Validate EU Peppol EN 16931, German XRechnung 3.0 XML, and B2B e-invoice compliance rules locally or via hosted MCP/OpenAPI
 
 </details>
 
