@@ -8,6 +8,7 @@
 
 # Official MCP Servers
 
+- [Soloknuckle](https://github.com/z99wE/soloknuckle) - Local hygiene CLI, GitHub Action, and MCP server for coding agents: secret scanning, forbidden-pattern gates, lint/test checks, and destructive-command interception.
 **The curated directory of official MCP servers.**<br/>
 **No unofficial forks, no abandoned projects, just servers you can trust.**
 
