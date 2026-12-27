@@ -178,6 +178,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[kagisearch/kagimcp](https://github.com/kagisearch/kagimcp)** - Search the web with Kagi
 - **[serpapi/serpapi-mcp](https://github.com/serpapi/serpapi-mcp)** - Search engine results through SerpApi
 - **[Tavily](https://github.com/tavily-ai/tavily-mcp)** - Web search and extraction with Tavily ([Claude](https://claude.com/marketplace/connectors/tavily))
+- **[IPtorch](https://github.com/NemoPowerTools/iptorch-mcp)** - Free full-text mechanical patent prior-art search across 7.2M US grants (1976+) and EP publications (Dec 1978+) with verbatim passage quotes and claim charts ([Claude](https://claude.ai/directory/connectors/iptorch-patent-search))
 - **[Perplexity](https://github.com/perplexityai/modelcontextprotocol)** - Web search with Perplexity
 - **[Parallel Search](https://github.com/parallel-web/search-mcp)** - Web search for AI agents via Parallel ([Claude](https://claude.com/marketplace/connectors/parallel-search))
 - **[Brave Search](https://github.com/brave/brave-search-mcp-server)** - Web, local and image search with Brave
