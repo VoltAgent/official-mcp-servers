@@ -653,6 +653,8 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Sprites](https://www.sprites.ai/mcp)** - Run and optimize ads on seven platforms from AI assistants
 - **[Constructable](https://constructable.ai/api-docs/mcp)** - Read and update construction RFIs, submittals, drawings and daily logs
 - **[traxy](https://docs.traxy.ai/integrations/ai-clients)** - AI GTM engine for B2B prospecting, enrichment and outbound
+- **[Content Distributor by ZHITONG](https://github.com/HUHANWEN09/zhitong-agent-plugins)** - Official API publishing to 15 social platforms with dryRun
+
 </details>
 
 ## 🔒 Security Notice
