@@ -247,6 +247,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Bitwarden](https://github.com/bitwarden/mcp-server)** - Interact with Bitwarden vaults
 - **[CrowdStrike](https://github.com/CrowdStrike/falcon-mcp)** - Connect agents to CrowdStrike Falcon for security operations
 - **[Have I Been Pwned](https://haveibeenpwned.com/Docs/MCP)** - Check breached accounts and passwords with HIBP ([Claude](https://claude.com/marketplace/connectors/have-i-been-pwned))
+- **[Fixlane Security](https://fixlane.poparecon.com/docs)** - Strictly read-only, zero-auth CVE and actively exploited developer software security incident checker with verified fix procedures (5 tools, Streamable HTTP) ([MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.lightsmite%2Ffixlane/versions/latest))
 
 </details>
 
@@ -326,6 +327,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Dun & Bradstreet](https://www.dnb.co.uk/solutions/artificial-intelligence/connectors/dnb-mcp.html)** - Dun & Bradstreet company, risk and finance analytics data
 - **[Vanguard](https://advisors.vanguard.com/content/dam/fas/engagement/VanguardAdvisorToolsConnector.pdf)** - Vanguard advisor tools, fund and portfolio data
 - **[ICE Data Services](https://claude.com/marketplace/connectors/ice-data-services)** - ICE fixed income, reference and market data
+- **[YGift (GiftChecker)](https://ygift.app/mcp-docs)** - Strictly read-only, zero-auth Telegram collectible gift market pricing (Stars, TON, USD), trait rarity, floor history, recent sales, and cheapest listings (16 tools, Streamable HTTP) ([MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/app.ygift%2Fygift/versions/latest))
 
 </details>
 
@@ -507,6 +509,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Ashby](https://docs.ashbyhq.com/mcp)** - Ashby ATS jobs, candidates and interview data ([Claude](https://claude.com/marketplace/connectors/ashby))
 - **[ZipRecruiter](https://api.ziprecruiter.com/mcp/docs)** - Search jobs and candidates on ZipRecruiter ([Claude](https://claude.com/marketplace/connectors/ziprecruiter))
 - **[Jobicy](https://github.com/Jobicy/remote-jobs-mcp-server)** - Search remote jobs, salaries and companies; no API key
+- **[Jobrona](https://app.jobrona.com/chatgpt-claude)** - Search 8M+ live jobs across direct company ATS boards, match resumes, benchmark salaries, and queue applications (44 tools, Streamable HTTP + OAuth 2.1 DCR) ([MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/com.jobrona%2Fjobrona/versions/latest))
 
 </details>
 
