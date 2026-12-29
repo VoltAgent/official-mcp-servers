@@ -410,6 +410,8 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Monotype](https://github.com/Monotype/fonts-mcp)** - Browse and license fonts from Monotype
 - **[SketchUp](https://help.sketchup.com/en/sketchup-claude-connector)** - Create and edit 3D models in SketchUp ([Claude](https://claude.com/marketplace/connectors/sketchup))
 
+- **[JGuang](https://jiguang132.com/agents)** - Free zero-auth MCP server for 35k+ SVG icons, 7.6k+ brand logos and 22 UI systems
+
 </details>
 
 <details open>
