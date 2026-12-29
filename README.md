@@ -358,7 +358,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[antvis/mcp-server-chart](https://github.com/antvis/mcp-server-chart)** - Generate charts with AntV
 - **[matlab/matlab-mcp-server](https://github.com/matlab/matlab-mcp-server)** - Run MATLAB code from AI assistants
 - **[elevenlabs/elevenlabs-mcp](https://github.com/elevenlabs/elevenlabs-mcp)** - Text to speech and voice tools from ElevenLabs
-- **[SkyworkAI/Mureka-mcp](https://github.com/SkyworkAI/Mureka-mcp)** - Generate music with Mureka
+- **[Mureka](https://github.com/Mureka-ai/mcp)** - Generate music via OAuth or the [local API-key server](https://github.com/SkyworkAI/Mureka-mcp).
 - **[zenml-io/mcp-zenml](https://github.com/zenml-io/mcp-zenml)** - Inspect ZenML pipelines and runs
 - **[video-db/agent-toolkit](https://github.com/video-db/agent-toolkit)** - Video search and editing with VideoDB
 - **[cloudinary/mcp-servers](https://github.com/cloudinary/mcp-servers)** - Cloudinary media management and transformation
