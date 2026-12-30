@@ -142,6 +142,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Google Analytics](https://github.com/googleanalytics/google-analytics-mcp)** - Query Google Analytics reports and properties
 - **[Datadog](https://docs.datadoghq.com/mcp_server/)** - Query Datadog logs, metrics, traces and incidents ([Claude](https://claude.com/marketplace/connectors/datadog))
 - **[UptimeRobot](https://help.uptimerobot.com/en/articles/12928342-uptimerobot-mcp-integration-guide)** - Monitors, incidents and status pages from UptimeRobot
+- **[LangWatch](https://github.com/langwatch/langwatch/tree/main/mcp/typescript)** - Search traces, query analytics and manage prompts in LangWatch
 
 </details>
 
