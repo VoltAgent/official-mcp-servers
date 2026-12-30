@@ -529,6 +529,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[CurlShot](https://curlshot.com/tools/screenshot-tool-for-ai-agents)** - Screenshot any web page as image, PDF or video
 - **[Runx](https://runx.ai/docs/mcp)** - Discover skills remotely; execute governed skills locally with receipts
 - **[Nitrosend](https://docs.nitrosend.com/mcp)** - Manage campaigns, flows, audiences and transactional email via MCP
+- **[ChargebackDesk](https://thechargebackdesk.com/assistants/mcp)** - Stripe chargeback workflow: inspect disputes, gather evidence, review responses
 - **[NotFair](https://github.com/nowork-studio/notfair-plugin)** - Hosted MCP for ad platforms, GA4, Search Console, and WordPress
 - **[ContextStream](https://github.com/contextstream/mcp-server)** - Shared project context and code search for AI coding agents
 - **[Atomic-Mail/atomic-mail-agentic](https://github.com/Atomic-Mail/atomic-mail-agentic)** - Agent-owned email inboxes over JMAP, hosted MCP server
