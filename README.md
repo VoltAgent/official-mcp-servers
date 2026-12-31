@@ -653,6 +653,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Sprites](https://www.sprites.ai/mcp)** - Run and optimize ads on seven platforms from AI assistants
 - **[Constructable](https://constructable.ai/api-docs/mcp)** - Read and update construction RFIs, submittals, drawings and daily logs
 - **[traxy](https://docs.traxy.ai/integrations/ai-clients)** - AI GTM engine for B2B prospecting, enrichment and outbound
+- **[MetaMirror Global B2B Compliance](https://github.com/ldc861117/global-b2b-compliance-mcp)** - Zero-key EU VIES VAT, Brazil PTAX, US Federal Register
 </details>
 
 ## 🔒 Security Notice
