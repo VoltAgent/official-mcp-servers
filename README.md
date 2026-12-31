@@ -468,6 +468,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Salesforce](https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/headless-360-mcp.html)** - Salesforce CRM data and actions via hosted MCP servers
 - **[Brevo](https://help.brevo.com/hc/en-us/articles/35030032898194-Brevo-connector-for-Claude-Use-your-Brevo-data-and-campaigns-in-Claude)** - Contacts, campaigns and transactional email in Brevo ([Claude](https://claude.com/marketplace/connectors/brevo))
 - **[Constant Contact](https://knowledgebase.constantcontact.com/email-digital-marketing/articles/KnowledgeBase/55227-How-to-install-the-Constant-Contact-Claude-connector)** - Email marketing contacts and campaigns in Constant Contact ([Claude](https://claude.com/marketplace/connectors/constant-contact))
+- **[SCOUT](https://github.com/anzy-renlab-ai/scout-mcp)** - Official remote MCP server for adversarial North American buyer validation on pricing pages, landing copy, and pre-deploy PR diffs (zero-key sandbox)
 - **[Buffer](https://developers.buffer.com/guides/integrations/claude)** - Schedule and manage social posts with Buffer
 - **[beehiiv](https://developers.beehiiv.com/)** - Newsletters, posts and subscribers in beehiiv ([Claude](https://claude.com/marketplace/connectors/beehiiv))
 - **[Moz](https://moz.com/api/docs/guides/mcp-servers)** - SEO keyword, link and site metrics from Moz
