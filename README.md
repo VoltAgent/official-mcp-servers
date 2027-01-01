@@ -12,7 +12,7 @@
 **No unofficial forks, no abandoned projects, just servers you can trust.**
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Servers Count](https://img.shields.io/badge/MCP%20Servers-527-blue?style=flat-square)
+![Servers Count](https://img.shields.io/badge/MCP%20Servers-561-blue?style=flat-square)
 ![Last Update](https://img.shields.io/github/last-commit/VoltAgent/official-mcp-servers?label=Last%20update&style=flat-square)
 [![Discord](https://img.shields.io/discord/1361559153780195478.svg?label=&logo=discord&logoColor=ffffff&color=7389D8&labelColor=6A7EC2)](https://s.voltagent.dev/discord)
 
@@ -142,6 +142,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Google Analytics](https://github.com/googleanalytics/google-analytics-mcp)** - Query Google Analytics reports and properties
 - **[Datadog](https://docs.datadoghq.com/mcp_server/)** - Query Datadog logs, metrics, traces and incidents ([Claude](https://claude.com/marketplace/connectors/datadog))
 - **[UptimeRobot](https://help.uptimerobot.com/en/articles/12928342-uptimerobot-mcp-integration-guide)** - Monitors, incidents and status pages from UptimeRobot
+- **[LangWatch](https://github.com/langwatch/langwatch/tree/main/mcp/typescript)** - Search traces, query analytics and manage prompts in LangWatch
 
 </details>
 
@@ -326,6 +327,8 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Dun & Bradstreet](https://www.dnb.co.uk/solutions/artificial-intelligence/connectors/dnb-mcp.html)** - Dun & Bradstreet company, risk and finance analytics data
 - **[Vanguard](https://advisors.vanguard.com/content/dam/fas/engagement/VanguardAdvisorToolsConnector.pdf)** - Vanguard advisor tools, fund and portfolio data
 - **[ICE Data Services](https://claude.com/marketplace/connectors/ice-data-services)** - ICE fixed income, reference and market data
+- **[Birdeye Data](https://data.birdeye.so/docs/agents/birdeye-mcp)** - Onchain token, trade, holder and wallet data from Birdeye
+- **[DexPaprika](https://github.com/coinpaprika/dexpaprika-mcp)** - DEX pool, token and OHLCV data across 30+ blockchains
 
 </details>
 
@@ -348,6 +351,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[RingCentral](https://mcp.labs.ringcentral.com/docs/servers/ringex-chat/)** - RingCentral team messaging, chats and posts
 - **[OneSignal](https://documentation.onesignal.com/docs/en/model-context-protocol)** - Users, messaging and delivery stats in OneSignal ([Claude](https://claude.com/marketplace/connectors/onesignal))
 - **[textbee/textbee-mcp](https://github.com/textbee/textbee-mcp)** - Send and read SMS through your own Android phone
+- **[Roam Virtual Office](https://developer.ro.am/docs/integrations/mcp)** - Meetings, transcripts, chat and calendar from your virtual office
 
 </details>
 
@@ -358,7 +362,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[antvis/mcp-server-chart](https://github.com/antvis/mcp-server-chart)** - Generate charts with AntV
 - **[matlab/matlab-mcp-server](https://github.com/matlab/matlab-mcp-server)** - Run MATLAB code from AI assistants
 - **[elevenlabs/elevenlabs-mcp](https://github.com/elevenlabs/elevenlabs-mcp)** - Text to speech and voice tools from ElevenLabs
-- **[SkyworkAI/Mureka-mcp](https://github.com/SkyworkAI/Mureka-mcp)** - Generate music with Mureka
+- **[Mureka](https://github.com/Mureka-ai/mcp)** - Generate and remix music with Mureka
 - **[zenml-io/mcp-zenml](https://github.com/zenml-io/mcp-zenml)** - Inspect ZenML pipelines and runs
 - **[video-db/agent-toolkit](https://github.com/video-db/agent-toolkit)** - Video search and editing with VideoDB
 - **[cloudinary/mcp-servers](https://github.com/cloudinary/mcp-servers)** - Cloudinary media management and transformation
@@ -494,6 +498,8 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Loop Returns](https://docs.loopreturns.com/mcp/overview)** - Manage ecommerce returns and exchanges with Loop
 - **[Sociality.io](https://github.com/socialityio/sociality-mcp)** - Social media analytics, post insights and competitor benchmarking
 - **[Poptin](https://developers.poptin.com/docs/mcp)** - Email campaigns, popup analytics, and audience segmentation through hosted OAuth
+- **[Improvado MCP](https://github.com/tekliner/improvado-mcp)** - Query connected advertising and marketing data
+- **[Sitechecker](https://docs.sitechecker.pro/mcp/introduction/)** - Site audit, rank tracking, GSC, GA4 and AI visibility
 
 </details>
 
@@ -507,6 +513,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Ashby](https://docs.ashbyhq.com/mcp)** - Ashby ATS jobs, candidates and interview data ([Claude](https://claude.com/marketplace/connectors/ashby))
 - **[ZipRecruiter](https://api.ziprecruiter.com/mcp/docs)** - Search jobs and candidates on ZipRecruiter ([Claude](https://claude.com/marketplace/connectors/ziprecruiter))
 - **[Jobicy](https://github.com/Jobicy/remote-jobs-mcp-server)** - Search remote jobs, salaries and companies; no API key
+- **[beBee](https://bebee.com/ai-apps)** - Global jobs, salaries, skill premiums and city purchasing power
 
 </details>
 
@@ -653,6 +660,35 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Sprites](https://www.sprites.ai/mcp)** - Run and optimize ads on seven platforms from AI assistants
 - **[Constructable](https://constructable.ai/api-docs/mcp)** - Read and update construction RFIs, submittals, drawings and daily logs
 - **[traxy](https://docs.traxy.ai/integrations/ai-clients)** - AI GTM engine for B2B prospecting, enrichment and outbound
+- **[Mnemoverse](https://github.com/mnemoverse/mcp-memory-server)** - Share persistent project memory across AI tools
+- **[NetAPI](https://github.com/coderockers/netapi-mcp)** - Domain and IP threat checks, new domains, Top 1M ranks
+- **[Taro's Tarot Card Data](https://github.com/TaroSchenker/tarot-card-data)** - Look up, filter, and draw all 78 tarot cards
+- **[60db](https://github.com/60db-ai/mcp)** - Text to speech, transcription, voices, and phone calls
+- **[FirstSales](https://firstsales.io/developers)** - Check email addresses, DNS records, and cold email spam score
+- **[BeliefState](https://github.com/Antcolombo/beliefstate-agent-integrations)** - Cited analyst research, investor theses, price targets and revisions
+- **[ReplyNodes](https://github.com/replynodes/replynodes-mcp)** - Company research, URL-to-Markdown, brand, and logo tools
+- **[BlitzGraph](https://blitzgraph.com/docs)** - Build and host apps with a graph database and workflows
+- **[WhoisFreaks](https://whoisfreaks.com/integrations/third-party/mcp-server)** - WHOIS, DNS, SSL, subdomain and IP intelligence for agents
+- **[SkipCalls](https://skipcalls.com/for-agents)** - AI phone receptionist managing calls, texts, bookings, and webhooks
+- **[BrewPage](https://github.com/kochetkov-ma/brewpage-openapi/tree/main/mcp-server)** - Publish HTML, Markdown, static sites and files as HTTPS links
+- **[Marly Studio](https://marly.studio/help?mode=agent)** - Turn long videos and streams into captioned vertical clips
+- **[Postey](https://postey.ai/mcp)** - Draft and publish social posts, with captions per network
+- **[Quantplay](https://www.quantplay.tech/blog/quantplay-mcp-server)** - Positions, orders and P&L across 10+ Indian brokers
+- **[Leap](https://www.tryleap.ai/docs/mcp/overview)** - Make images, video, music and speech with Veo, Kling, FLUX
+- **[Bump Tools](https://tools.bump.fm/mcp)** - 36 audio mastering, LUFS, stem, royalty and DJ tools
+- **[HProxy](https://github.com/hproxy-com/hproxy-mcp)** - Free proxy list, live proxy checker and IP lookup
+- **[aikstockdata](https://github.com/na77tech-creator/aikstockdata)** - Korean stock closing prices and DART filings, no API key
+- **[Wayfern](https://wayfern.com/docs/mcp)** - Search, scrape, crawl and screenshot the web with Wayfern
+- **[VideoTranslator.org](https://videotranslator.org/docs/mcp)** - Translate, subtitle, and AI-dub videos in 31 languages
+- **[Outscraper](https://github.com/outscraper/outscraper-mcp-server)** - Google Maps places, reviews and company data enrichment
+- **[Everygen](https://everygen.ai/ai-video-mcp)** - Generate AI video and images with several models
+- **[AgentX](https://www.agentxhq.com/docs/mcp)** - Check on and hand work to your AI coding agents
+- **[Rankpilot.dev - SEO Autopilot](https://rankpilot.dev/helpcenter/mcp/claude)** - Plan, edit and publish your Rankpilot SEO articles
+- **[Rentshelf](https://rentshelf.app/integrations/claude-mcp)** - Manage Shopify product rentals, availability, quotes, pickups, returns and deposits
+- **[IPtorch](https://iptorch.com/free-patent-search-connector)** - Full-text patent prior-art search with quotes and claim charts
+- **[JGuang](https://jiguang132.com/agents)** - Free SVG icons, brand logos and UI systems for agents
+- **[Laws.sg](https://laws.sg)** - Search Singapore statutes and subsidiary legislation
+- **[Grades.com](https://www.grades.com/product/reviews-mcp)** - Read reviews, draft replies and send review requests
 - **[Prosode](https://github.com/jordan-gibbs/prosode)** - Train writing-style LoRAs and render fact-checked prose
 </details>
 
@@ -668,6 +704,7 @@ We welcome contributions! See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
 
 - Submit new servers via PR
 - Improve existing descriptions and links
+- If you find this list useful, consider starring the repo so more people discover these servers
 
 **Note:** Please do not submit servers you created recently. We focus on official servers and community-adopted projects proven in real-world usage. Quality over quantity.
 
