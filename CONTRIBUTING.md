@@ -12,10 +12,10 @@ Add your server to the end of the relevant category in `README.md`:
 - **[Name](https://github.com/org/repo)** - Short description of what it does
 ```
 
-If the server has no public repository, link to the vendor's official MCP documentation instead. You can add the Claude connector page at the end of the line when one exists:
+If the server has no public repository, link to the vendor's official MCP documentation instead. Do not add connector or directory links at the end of the line:
 
 ```markdown
-- **[Name](https://vendor.com/docs/mcp)** - Short description ([Claude](https://claude.com/marketplace/connectors/name))
+- **[Name](https://vendor.com/docs/mcp)** - Short description
 ```
 
 ### Where to Add
