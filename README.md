@@ -232,6 +232,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Base44](https://docs.base44.com/developers/backend/overview/mcp-server)** - Build and manage Base44 apps and backend data ([Claude](https://claude.com/marketplace/connectors/base44))
 - **[ClickHouse/loom](https://github.com/ClickHouse/loom)** - Coding-agent memory linked to code, plus a code index
 - **[TestMu Embody](https://github.com/LambdaTest/embody)** - Lease real phones, Macs and Linux desktops to agents
+- **[WCAGDoc Studio](https://github.com/wcagdoc/wcagdoc-mcp)** - Deterministic PDF/UA-1 (ISO 14289-1), WCAG 2.2 AA HTML5, and 240-DPI pixel contrast PDF accessibility auditing and remediation remote MCP server (`https://wcagdoc.com/mcp`).
 
 </details>
 
