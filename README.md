@@ -307,26 +307,26 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Ramp Data](https://docs.ramp.com/developer-api/v1/ramp-mcp)** - Query Ramp spend data and take actions
 - **[QuickBooks](https://github.com/intuit/quickbooks-online-mcp-server)** - Access QuickBooks Online accounting data and reports
 - **[Gusto](https://docs.gusto.com/app-integrations/docs/mcp)** - Payroll, time-off, and workforce data from Gusto
-- **[Cash App](https://claude.com/marketplace/connectors/cash-app)** - Order by Cash App restaurant discovery and checkout
+- **[Cash App](https://goose-docs.ai/docs/mcp/cash-app-mcp/)** - Order by Cash App restaurant discovery and checkout
 - **[Crypto.com](https://mcp.crypto.com/docs)** - Real-time crypto prices, order books, and market data
 - **[IBKR](https://www.interactivebrokers.com/en/trading/ai-integrations.php)** - Analyze IBKR portfolio, positions, and risk with AI
 - **[FactSet](https://developer.factset.com/mcp/factset-ai-ready-data-mcp)** - FactSet fundamentals, estimates, prices, and ownership data
-- **[PitchBook](https://claude.com/marketplace/connectors/pitchbook)** - Private market deals, investors, and company profiles
+- **[PitchBook](https://pitchbook.com/help/getting-started-pitchbook-data-mcp)** - Private market deals, investors, and company profiles
 - **[Morningstar](https://developer.morningstar.com/direct-web-services/documentation/mcp-server/morningstar-mcp-server)** - Morningstar analyst research and investment data
 - **[S&P Global](https://docs.kensho.com/llmreadyapi/mcp)** - S&P Capital IQ financial data via Kensho
 - **[LSEG](https://www.lseg.com/en/solutions/ai-finance-solutions/lseg-mcp)** - LSEG analytics, fundamentals, macro data, and Reuters news
 - **[MSCI](https://www.msci.com/data-and-analytics/private-asset-solutions/ai-for-private-markets/private-assets-ai-connector)** - MSCI index, risk, and private assets data
 - **[Moody's](https://www.moodys.com/web/en/us/genai/model-context-protocol.html)** - Credit ratings and research via Moody's GenAI data
-- **[Carta](https://claude.com/marketplace/connectors/carta)** - Cap table, investor, and fund data from Carta
+- **[Carta](https://docs.carta.com/api-platform/guides/guides/claude-mcp-setup/)** - Cap table, investor, and fund data from Carta
 - **[Alpaca](https://github.com/alpacahq/alpaca-mcp-server)** - Trade stocks, ETFs and crypto through Alpaca
 - **[CoinGecko](https://docs.coingecko.com/ai-integration/mcp-server)** - Crypto prices, market and onchain data from CoinGecko
 - **[CoinDesk](https://mcp.coindesk.com/)** - Crypto news, indices and market data from CoinDesk
 - **[Mastercard](https://developer.mastercard.com/platform/documentation/agent-toolkit/)** - Mastercard developer APIs and agent toolkit
 - **[Crunchbase](https://data.crunchbase.com/docs/mcp-overview)** - Company, funding and investor data from Crunchbase
-- **[CB Insights](https://claude.com/marketplace/connectors/cb-insights)** - Market intelligence and company research from CB Insights
+- **[CB Insights](https://www.cbinsights.com/mcp-integration/)** - Market intelligence and company research from CB Insights
 - **[Dun & Bradstreet](https://www.dnb.co.uk/solutions/artificial-intelligence/connectors/dnb-mcp.html)** - Dun & Bradstreet company, risk and finance analytics data
 - **[Vanguard](https://advisors.vanguard.com/content/dam/fas/engagement/VanguardAdvisorToolsConnector.pdf)** - Vanguard advisor tools, fund and portfolio data
-- **[ICE Data Services](https://claude.com/marketplace/connectors/ice-data-services)** - ICE fixed income, reference and market data
+- **[ICE Data Services](https://www.ice.com/fixed-income-data-services/access-and-delivery/mcp-connector)** - ICE fixed income, reference and market data
 - **[Birdeye Data](https://data.birdeye.so/docs/agents/birdeye-mcp)** - Onchain token, trade, holder and wallet data from Birdeye
 - **[DexPaprika](https://github.com/coinpaprika/dexpaprika-mcp)** - DEX pool, token and OHLCV data across 30+ blockchains
 
@@ -398,7 +398,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 
 - **[Figma](https://github.com/figma/mcp-server-guide)** - Figma design context for code generation
 - **[Canva](https://www.canva.dev/docs/apps/mcp/)** - Create and edit Canva designs
-- **[Miro](https://claude.com/marketplace/connectors/miro)** - Miro boards and diagrams
+- **[Miro](https://developers.miro.com/docs/miro-mcp)** - Miro boards and diagrams
 - **[Notion](https://github.com/makenotion/notion-mcp-server)** - Notion pages and databases
 - **[Linear](https://linear.app/docs/mcp)** - Linear issues and projects
 - **[Atlassian](https://github.com/atlassian/atlassian-mcp-server)** - Jira and Confluence from Atlassian
@@ -427,7 +427,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Uber Eats](https://claude.com/marketplace/connectors/uber-eats)** - Browse restaurants and order food delivery
 - **[Instacart](https://docs.instacart.com/mcp_servers)** - Grocery shopping lists and recipe pages
 - **[Spotify](https://claude.com/marketplace/connectors/spotify)** - Music and podcast discovery and recommendations
-- **[Strava](https://claude.com/marketplace/connectors/strava)** - Access activities, routes and training history
+- **[Strava](https://support.strava.com/en-us/articles/15401531-strava-mcp-connector)** - Access activities, routes and training history
 - **[Zomato](https://github.com/Zomato/mcp-server-manifest)** - Search restaurants, build carts and order food
 - **[StubHub](https://claude.com/marketplace/connectors/stubhub)** - Live event tickets, availability and pricing
 - **[Viator](https://docs.viator.com/partner-api/mcp/)** - Search tours, activities and experience details
@@ -480,7 +480,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[AWeber](https://docs.aweber.com/integrations/integrations/aweber-mcp-integration-ai-powered-email-marketing-management)** - Email lists, subscribers and campaigns in AWeber
 - **[Jasper](https://developers.jasper.ai/docs/jasper-mcp-server)** - Generate on-brand marketing content with Jasper
 - **[Omnisend](https://api-docs.omnisend.com/reference/mcp-server-v2)** - Ecommerce email and SMS marketing in Omnisend
-- **[Meltwater](https://claude.com/marketplace/connectors/meltwater)** - Media monitoring and social listening from Meltwater
+- **[Meltwater](https://developer.meltwater.com/guides/meltwater-mcp/connectors/overview/)** - Media monitoring and social listening from Meltwater
 - **[SE Ranking](https://seranking.com/api/integrations/mcp/)** - SEO rankings, keywords and backlinks from SE Ranking
 - **[Livestorm](https://developers.livestorm.co/docs/model-context-protocol-mcp)** - Webinars, events and registrants in Livestorm
 - **[Rebrandly](https://developers.rebrandly.com/docs/mcp-tools-reference)** - Create and track branded short links with Rebrandly
@@ -490,7 +490,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Similarweb](https://docs.similarweb.com/api-v5/mcp/mcp-setup)** - Website traffic and digital market data from Similarweb
 - **[Comscore](https://mcp.comscore.com/)** - Audience measurement and media analytics from Comscore
 - **[Typeform](https://www.typeform.com/developers/mcp/)** - Create forms and read responses in Typeform
-- **[SurveyMonkey](https://claude.com/marketplace/connectors/surveymonkey)** - Create surveys and analyze responses in SurveyMonkey
+- **[SurveyMonkey](https://help.surveymonkey.com/en/surveymonkey/integrations/llm-connectors/)** - Create surveys and analyze responses in SurveyMonkey
 - **[Cognito Forms](https://www.cognitoforms.com/support/1038/data-integration/mcp-connector)** - Forms, entries and workflows in Cognito Forms
 - **[iubenda](https://www.iubenda.com/en/help/222393-how-to-connect-iubenda-to-claude-and-chatgpt/)** - Privacy policies, cookie consent and compliance with iubenda
 - **[IndiaMART](https://imgpt.indiamart.com/docs)** - Search suppliers and products on IndiaMART B2B marketplace
