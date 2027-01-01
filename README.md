@@ -667,6 +667,7 @@ We welcome contributions! See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
 
 - Submit new servers via PR
 - Improve existing descriptions and links
+- If you find this list useful, consider starring the repo so more people discover these servers
 
 **Note:** Please do not submit servers you created recently. We focus on official servers and community-adopted projects proven in real-world usage. Quality over quantity.
 
