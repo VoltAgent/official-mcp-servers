@@ -661,6 +661,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[BeliefState](https://github.com/Antcolombo/beliefstate-agent-integrations)** - Cited analyst research, investor theses, price targets and revisions
 - **[ReplyNodes](https://github.com/replynodes/replynodes-mcp)** - Company research, URL-to-Markdown, brand, and logo tools
 - **[BlitzGraph](https://blitzgraph.com/docs)** - Build and host apps with a graph database and workflows
+- **[WhoisFreaks](https://whoisfreaks.com/integrations/third-party/mcp-server)** - WHOIS, DNS, SSL, subdomain and IP intelligence for agents
 </details>
 
 ## 🔒 Security Notice
