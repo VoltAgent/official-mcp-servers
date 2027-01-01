@@ -668,6 +668,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[BrewPage](https://github.com/kochetkov-ma/brewpage-openapi/tree/main/mcp-server)** - Publish HTML, Markdown, static sites and files as HTTPS links
 - **[Marly Studio](https://marly.studio/help?mode=agent)** - Turn long videos and streams into captioned vertical clips
 - **[Postey](https://postey.ai/mcp)** - Draft and publish social posts, with captions per network
+- **[Quantplay](https://www.quantplay.tech/blog/quantplay-mcp-server)** - Positions, orders and P&L across 10+ Indian brokers
 </details>
 
 ## 🔒 Security Notice
