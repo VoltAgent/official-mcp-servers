@@ -671,6 +671,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Quantplay](https://www.quantplay.tech/blog/quantplay-mcp-server)** - Positions, orders and P&L across 10+ Indian brokers
 - **[Leap](https://www.tryleap.ai/docs/mcp/overview)** - Make images, video, music and speech with Veo, Kling, FLUX
 - **[Bump Tools](https://tools.bump.fm/mcp)** - 36 audio mastering, LUFS, stem, royalty and DJ tools
+- **[HProxy](https://github.com/hproxy-com/hproxy-mcp)** - Free proxy list, live proxy checker and IP lookup
 </details>
 
 ## 🔒 Security Notice
