@@ -681,6 +681,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[VideoTranslator.org](https://videotranslator.org/docs/mcp)** - Translate, subtitle, and AI-dub videos in 31 languages
 - **[Outscraper](https://github.com/outscraper/outscraper-mcp-server)** - Google Maps places, reviews and company data enrichment
 - **[Everygen](https://everygen.ai/ai-video-mcp)** - Generate AI video and images with several models
+- **[AgentX](https://www.agentxhq.com/docs/mcp)** - Check on and hand work to your AI coding agents
 </details>
 
 ## 🔒 Security Notice
