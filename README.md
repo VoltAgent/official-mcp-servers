@@ -348,6 +348,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[RingCentral](https://mcp.labs.ringcentral.com/docs/servers/ringex-chat/)** - RingCentral team messaging, chats and posts
 - **[OneSignal](https://documentation.onesignal.com/docs/en/model-context-protocol)** - Users, messaging and delivery stats in OneSignal ([Claude](https://claude.com/marketplace/connectors/onesignal))
 - **[textbee/textbee-mcp](https://github.com/textbee/textbee-mcp)** - Send and read SMS through your own Android phone
+- **[Roam Virtual Office](https://developer.ro.am/docs/integrations/mcp)** - Meetings, transcripts, chat and calendar from your virtual office
 
 </details>
 
@@ -494,6 +495,8 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Loop Returns](https://docs.loopreturns.com/mcp/overview)** - Manage ecommerce returns and exchanges with Loop
 - **[Sociality.io](https://github.com/socialityio/sociality-mcp)** - Social media analytics, post insights and competitor benchmarking
 - **[Poptin](https://developers.poptin.com/docs/mcp)** - Email campaigns, popup analytics, and audience segmentation through hosted OAuth
+- **[Improvado MCP](https://github.com/tekliner/improvado-mcp)** - Query connected advertising and marketing data
+- **[Sitechecker](https://docs.sitechecker.pro/mcp/introduction/)** - Site audit, rank tracking, GSC, GA4 and AI visibility
 
 </details>
 
@@ -653,6 +656,23 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Sprites](https://www.sprites.ai/mcp)** - Run and optimize ads on seven platforms from AI assistants
 - **[Constructable](https://constructable.ai/api-docs/mcp)** - Read and update construction RFIs, submittals, drawings and daily logs
 - **[traxy](https://docs.traxy.ai/integrations/ai-clients)** - AI GTM engine for B2B prospecting, enrichment and outbound
+- **[Mnemoverse](https://github.com/mnemoverse/mcp-memory-server)** - Share persistent project memory across AI tools
+- **[NetAPI](https://github.com/coderockers/netapi-mcp)** - Domain and IP threat checks, new domains, Top 1M ranks
+- **[Taro's Tarot Card Data](https://github.com/TaroSchenker/tarot-card-data)** - Look up, filter, and draw all 78 tarot cards
+- **[60db](https://github.com/60db-ai/mcp)** - Text to speech, transcription, voices, and phone calls
+- **[FirstSales](https://firstsales.io/developers)** - Check email addresses, DNS records, and cold email spam score
+- **[BeliefState](https://github.com/Antcolombo/beliefstate-agent-integrations)** - Cited analyst research, investor theses, price targets and revisions
+- **[ReplyNodes](https://github.com/replynodes/replynodes-mcp)** - Company research, URL-to-Markdown, brand, and logo tools
+- **[BlitzGraph](https://blitzgraph.com/docs)** - Build and host apps with a graph database and workflows
+- **[WhoisFreaks](https://whoisfreaks.com/integrations/third-party/mcp-server)** - WHOIS, DNS, SSL, subdomain and IP intelligence for agents
+- **[SkipCalls](https://skipcalls.com/for-agents)** - AI phone receptionist managing calls, texts, bookings, and webhooks ([Claude](https://claude.ai/directory/skipcalls))
+- **[BrewPage](https://github.com/kochetkov-ma/brewpage-openapi/tree/main/mcp-server)** - Publish HTML, Markdown, static sites and files as HTTPS links
+- **[Marly Studio](https://marly.studio/help?mode=agent)** - Turn long videos and streams into captioned vertical clips
+- **[Postey](https://postey.ai/mcp)** - Draft and publish social posts, with captions per network
+- **[Quantplay](https://www.quantplay.tech/blog/quantplay-mcp-server)** - Positions, orders and P&L across 10+ Indian brokers
+- **[Leap](https://www.tryleap.ai/docs/mcp/overview)** - Make images, video, music and speech with Veo, Kling, FLUX
+- **[Bump Tools](https://tools.bump.fm/mcp)** - 36 audio mastering, LUFS, stem, royalty and DJ tools
+- **[HProxy](https://github.com/hproxy-com/hproxy-mcp)** - Free proxy list, live proxy checker and IP lookup
 - **[aikstockdata](https://github.com/na77tech-creator/aikstockdata)** - Korean stock closing prices and DART filings, no API key
 </details>
 
@@ -668,6 +688,7 @@ We welcome contributions! See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
 
 - Submit new servers via PR
 - Improve existing descriptions and links
+- If you find this list useful, consider starring the repo so more people discover these servers
 
 **Note:** Please do not submit servers you created recently. We focus on official servers and community-adopted projects proven in real-world usage. Quality over quantity.
 
