@@ -662,6 +662,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[ReplyNodes](https://github.com/replynodes/replynodes-mcp)** - Company research, URL-to-Markdown, brand, and logo tools
 - **[BlitzGraph](https://blitzgraph.com/docs)** - Build and host apps with a graph database and workflows
 - **[WhoisFreaks](https://whoisfreaks.com/integrations/third-party/mcp-server)** - WHOIS, DNS, SSL, subdomain and IP intelligence for agents
+- **[SkipCalls](https://skipcalls.com/for-agents)** - AI phone receptionist managing calls, texts, bookings, and webhooks ([Claude](https://claude.ai/directory/skipcalls))
 </details>
 
 ## 🔒 Security Notice
