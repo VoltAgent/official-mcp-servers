@@ -500,7 +500,6 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Poptin](https://developers.poptin.com/docs/mcp)** - Email campaigns, popup analytics, and audience segmentation through hosted OAuth
 - **[Improvado MCP](https://github.com/tekliner/improvado-mcp)** - Query connected advertising and marketing data
 - **[Sitechecker](https://docs.sitechecker.pro/mcp/introduction/)** - Site audit, rank tracking, GSC, GA4 and AI visibility
-- **[Rentshelf](https://rentshelf.app/integrations/claude-mcp)** - Manage Shopify product rentals, availability, quotes, pickups, returns and deposits (23 OAuth tools)
 
 </details>
 
@@ -685,6 +684,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Everygen](https://everygen.ai/ai-video-mcp)** - Generate AI video and images with several models
 - **[AgentX](https://www.agentxhq.com/docs/mcp)** - Check on and hand work to your AI coding agents
 - **[Rankpilot.dev - SEO Autopilot](https://rankpilot.dev/helpcenter/mcp/claude)** - Plan, edit and publish your Rankpilot SEO articles ([Claude](https://claude.ai/directory/rankpilot-dev))
+- **[Rentshelf](https://rentshelf.app/integrations/claude-mcp)** - Manage Shopify product rentals, availability, quotes, pickups, returns and deposits
 </details>
 
 ## 🔒 Security Notice
