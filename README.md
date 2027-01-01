@@ -528,6 +528,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Rhino Rank](https://app.rhinorank.io/mcp/setup)** - Quote, order and manage link building and press releases
 - **[CurlShot](https://curlshot.com/tools/screenshot-tool-for-ai-agents)** - Screenshot any web page as image, PDF or video
 - **[Runx](https://runx.ai/docs/mcp)** - Discover skills remotely; execute governed skills locally with receipts
+- **[A1 Lane](https://docs.a1lane.ai/mcp/overview)** - Social media scheduling and publishing across 12 platforms, plus 7 community connectors, with per-destination delivery receipts
 - **[Nitrosend](https://docs.nitrosend.com/mcp)** - Manage campaigns, flows, audiences and transactional email via MCP
 - **[NotFair](https://github.com/nowork-studio/notfair-plugin)** - Hosted MCP for ad platforms, GA4, Search Console, and WordPress
 - **[ContextStream](https://github.com/contextstream/mcp-server)** - Shared project context and code search for AI coding agents
