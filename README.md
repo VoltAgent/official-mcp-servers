@@ -496,6 +496,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Sociality.io](https://github.com/socialityio/sociality-mcp)** - Social media analytics, post insights and competitor benchmarking
 - **[Poptin](https://developers.poptin.com/docs/mcp)** - Email campaigns, popup analytics, and audience segmentation through hosted OAuth
 - **[Improvado MCP](https://github.com/tekliner/improvado-mcp)** - Query connected advertising and marketing data
+- **[Sitechecker](https://docs.sitechecker.pro/mcp/introduction/)** - Site audit, rank tracking, GSC, GA4 and AI visibility
 
 </details>
 
