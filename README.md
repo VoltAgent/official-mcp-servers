@@ -655,6 +655,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[traxy](https://docs.traxy.ai/integrations/ai-clients)** - AI GTM engine for B2B prospecting, enrichment and outbound
 - **[Mnemoverse](https://github.com/mnemoverse/mcp-memory-server)** - Share persistent project memory across AI tools
 - **[NetAPI](https://github.com/coderockers/netapi-mcp)** - Domain and IP threat checks, new domains, Top 1M ranks
+- **[Taro's Tarot Card Data](https://github.com/TaroSchenker/tarot-card-data)** - Look up, filter, and draw all 78 tarot cards
 </details>
 
 ## 🔒 Security Notice
