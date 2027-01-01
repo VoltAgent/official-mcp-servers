@@ -688,6 +688,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[IPtorch](https://iptorch.com/free-patent-search-connector)** - Full-text patent prior-art search with quotes and claim charts
 - **[JGuang](https://jiguang132.com/agents)** - Free SVG icons, brand logos and UI systems for agents
 - **[Laws.sg](https://laws.sg)** - Search Singapore statutes and subsidiary legislation
+- **[Grades.com](https://www.grades.com/product/reviews-mcp)** - Read reviews, draft replies and send review requests
 </details>
 
 ## 🔒 Security Notice
