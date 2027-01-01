@@ -674,6 +674,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Bump Tools](https://tools.bump.fm/mcp)** - 36 audio mastering, LUFS, stem, royalty and DJ tools
 - **[HProxy](https://github.com/hproxy-com/hproxy-mcp)** - Free proxy list, live proxy checker and IP lookup
 - **[aikstockdata](https://github.com/na77tech-creator/aikstockdata)** - Korean stock closing prices and DART filings, no API key
+- **[Wayfern](https://wayfern.com/docs/mcp)** - Search, scrape, crawl and screenshot the web with Wayfern
 </details>
 
 ## 🔒 Security Notice
