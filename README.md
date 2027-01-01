@@ -327,6 +327,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Vanguard](https://advisors.vanguard.com/content/dam/fas/engagement/VanguardAdvisorToolsConnector.pdf)** - Vanguard advisor tools, fund and portfolio data
 - **[ICE Data Services](https://claude.com/marketplace/connectors/ice-data-services)** - ICE fixed income, reference and market data
 - **[Birdeye Data](https://data.birdeye.so/docs/agents/birdeye-mcp)** - Onchain token, trade, holder and wallet data from Birdeye
+- **[DexPaprika](https://github.com/coinpaprika/dexpaprika-mcp)** - DEX pool, token and OHLCV data across 30+ blockchains
 
 </details>
 
