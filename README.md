@@ -658,6 +658,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Taro's Tarot Card Data](https://github.com/TaroSchenker/tarot-card-data)** - Look up, filter, and draw all 78 tarot cards
 - **[60db](https://github.com/60db-ai/mcp)** - Text to speech, transcription, voices, and phone calls
 - **[FirstSales](https://firstsales.io/developers)** - Check email addresses, DNS records, and cold email spam score
+- **[BeliefState](https://github.com/Antcolombo/beliefstate-agent-integrations)** - Cited analyst research, investor theses, price targets and revisions
 </details>
 
 ## 🔒 Security Notice
