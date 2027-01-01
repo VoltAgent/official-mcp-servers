@@ -189,7 +189,6 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[CourtListener](https://github.com/freelawproject/courtlistener-api-client/blob/main/MCP_README.md)** - Search US court opinions, dockets and judges ([Claude](https://claude.com/marketplace/connectors/courtlistener))
 - **[IBISWorld](https://help.ibisworld.com/en/articles/14627556-ibisworld-mcp-server-documentation)** - Industry research reports and market data from IBISWorld ([Claude](https://claude.com/marketplace/connectors/ibisworld))
 - **[TinyFish](https://docs.tinyfish.ai/mcp-integration)** - Web search, page fetch and browser agent from TinyFish
-- **[IPtorch](https://iptorch.com/free-patent-search-connector)** - Free full-text mechanical patent prior-art search across 6.2M US grants (1976+) and EP publications (Dec 1978+) with verbatim passage quotes and claim charts ([Claude](https://claude.ai/directory/connectors/iptorch-patent-search))
 
 </details>
 
@@ -686,6 +685,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[AgentX](https://www.agentxhq.com/docs/mcp)** - Check on and hand work to your AI coding agents
 - **[Rankpilot.dev - SEO Autopilot](https://rankpilot.dev/helpcenter/mcp/claude)** - Plan, edit and publish your Rankpilot SEO articles ([Claude](https://claude.ai/directory/rankpilot-dev))
 - **[Rentshelf](https://rentshelf.app/integrations/claude-mcp)** - Manage Shopify product rentals, availability, quotes, pickups, returns and deposits
+- **[IPtorch](https://iptorch.com/free-patent-search-connector)** - Full-text patent prior-art search with quotes and claim charts ([Claude](https://claude.ai/directory/connectors/iptorch-patent-search))
 </details>
 
 ## 🔒 Security Notice
