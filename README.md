@@ -664,6 +664,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[BlitzGraph](https://blitzgraph.com/docs)** - Build and host apps with a graph database and workflows
 - **[WhoisFreaks](https://whoisfreaks.com/integrations/third-party/mcp-server)** - WHOIS, DNS, SSL, subdomain and IP intelligence for agents
 - **[SkipCalls](https://skipcalls.com/for-agents)** - AI phone receptionist managing calls, texts, bookings, and webhooks ([Claude](https://claude.ai/directory/skipcalls))
+- **[BrewPage](https://github.com/kochetkov-ma/brewpage-openapi/tree/main/mcp-server)** - Publish HTML, Markdown, static sites and files as HTTPS links
 </details>
 
 ## 🔒 Security Notice
