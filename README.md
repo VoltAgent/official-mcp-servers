@@ -669,7 +669,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[ReplyNodes](https://github.com/replynodes/replynodes-mcp)** - Company research, URL-to-Markdown, brand, and logo tools
 - **[BlitzGraph](https://blitzgraph.com/docs)** - Build and host apps with a graph database and workflows
 - **[WhoisFreaks](https://whoisfreaks.com/integrations/third-party/mcp-server)** - WHOIS, DNS, SSL, subdomain and IP intelligence for agents
-- **[SkipCalls](https://skipcalls.com/for-agents)** - AI phone receptionist managing calls, texts, bookings, and webhooks ([Claude](https://claude.ai/directory/skipcalls))
+- **[SkipCalls](https://skipcalls.com/for-agents)** - AI phone receptionist managing calls, texts, bookings, and webhooks
 - **[BrewPage](https://github.com/kochetkov-ma/brewpage-openapi/tree/main/mcp-server)** - Publish HTML, Markdown, static sites and files as HTTPS links
 - **[Marly Studio](https://marly.studio/help?mode=agent)** - Turn long videos and streams into captioned vertical clips
 - **[Postey](https://postey.ai/mcp)** - Draft and publish social posts, with captions per network
@@ -683,9 +683,9 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Outscraper](https://github.com/outscraper/outscraper-mcp-server)** - Google Maps places, reviews and company data enrichment
 - **[Everygen](https://everygen.ai/ai-video-mcp)** - Generate AI video and images with several models
 - **[AgentX](https://www.agentxhq.com/docs/mcp)** - Check on and hand work to your AI coding agents
-- **[Rankpilot.dev - SEO Autopilot](https://rankpilot.dev/helpcenter/mcp/claude)** - Plan, edit and publish your Rankpilot SEO articles ([Claude](https://claude.ai/directory/rankpilot-dev))
+- **[Rankpilot.dev - SEO Autopilot](https://rankpilot.dev/helpcenter/mcp/claude)** - Plan, edit and publish your Rankpilot SEO articles
 - **[Rentshelf](https://rentshelf.app/integrations/claude-mcp)** - Manage Shopify product rentals, availability, quotes, pickups, returns and deposits
-- **[IPtorch](https://iptorch.com/free-patent-search-connector)** - Full-text patent prior-art search with quotes and claim charts ([Claude](https://claude.ai/directory/connectors/iptorch-patent-search))
+- **[IPtorch](https://iptorch.com/free-patent-search-connector)** - Full-text patent prior-art search with quotes and claim charts
 - **[JGuang](https://jiguang132.com/agents)** - Free SVG icons, brand logos and UI systems for agents
 </details>
 
