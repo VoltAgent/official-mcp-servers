@@ -686,6 +686,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Rankpilot.dev - SEO Autopilot](https://rankpilot.dev/helpcenter/mcp/claude)** - Plan, edit and publish your Rankpilot SEO articles ([Claude](https://claude.ai/directory/rankpilot-dev))
 - **[Rentshelf](https://rentshelf.app/integrations/claude-mcp)** - Manage Shopify product rentals, availability, quotes, pickups, returns and deposits
 - **[IPtorch](https://iptorch.com/free-patent-search-connector)** - Full-text patent prior-art search with quotes and claim charts ([Claude](https://claude.ai/directory/connectors/iptorch-patent-search))
+- **[JGuang](https://jiguang132.com/agents)** - Free SVG icons, brand logos and UI systems for agents
 </details>
 
 ## 🔒 Security Notice
