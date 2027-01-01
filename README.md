@@ -348,6 +348,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[RingCentral](https://mcp.labs.ringcentral.com/docs/servers/ringex-chat/)** - RingCentral team messaging, chats and posts
 - **[OneSignal](https://documentation.onesignal.com/docs/en/model-context-protocol)** - Users, messaging and delivery stats in OneSignal ([Claude](https://claude.com/marketplace/connectors/onesignal))
 - **[textbee/textbee-mcp](https://github.com/textbee/textbee-mcp)** - Send and read SMS through your own Android phone
+- **[Roam Virtual Office](https://developer.ro.am/docs/integrations/mcp)** - Meetings, transcripts, chat and calendar from your virtual office
 
 </details>
 
