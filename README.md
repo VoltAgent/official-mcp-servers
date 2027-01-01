@@ -684,6 +684,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Everygen](https://everygen.ai/ai-video-mcp)** - Generate AI video and images with several models
 - **[AgentX](https://www.agentxhq.com/docs/mcp)** - Check on and hand work to your AI coding agents
 - **[Rankpilot.dev - SEO Autopilot](https://rankpilot.dev/helpcenter/mcp/claude)** - Plan, edit and publish your Rankpilot SEO articles ([Claude](https://claude.ai/directory/rankpilot-dev))
+- **[Rentshelf](https://rentshelf.app/integrations/claude-mcp)** - Manage Shopify product rentals, availability, quotes, pickups, returns and deposits
 </details>
 
 ## 🔒 Security Notice
