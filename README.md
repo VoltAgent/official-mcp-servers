@@ -653,6 +653,13 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Sprites](https://www.sprites.ai/mcp)** - Run and optimize ads on seven platforms from AI assistants
 - **[Constructable](https://constructable.ai/api-docs/mcp)** - Read and update construction RFIs, submittals, drawings and daily logs
 - **[traxy](https://docs.traxy.ai/integrations/ai-clients)** - AI GTM engine for B2B prospecting, enrichment and outbound
+- **[Mnemoverse](https://github.com/mnemoverse/mcp-memory-server)** - Share persistent project memory across AI tools
+- **[NetAPI](https://github.com/coderockers/netapi-mcp)** - Domain and IP threat checks, new domains, Top 1M ranks
+- **[Taro's Tarot Card Data](https://github.com/TaroSchenker/tarot-card-data)** - Look up, filter, and draw all 78 tarot cards
+- **[60db](https://github.com/60db-ai/mcp)** - Text to speech, transcription, voices, and phone calls
+- **[FirstSales](https://firstsales.io/developers)** - Check email addresses, DNS records, and cold email spam score
+- **[BeliefState](https://github.com/Antcolombo/beliefstate-agent-integrations)** - Cited analyst research, investor theses, price targets and revisions
+- **[ReplyNodes](https://github.com/replynodes/replynodes-mcp)** - Company research, URL-to-Markdown, brand, and logo tools
 - **[BlitzGraph](https://blitzgraph.com/docs)** - Build and host apps with a graph database and workflows
 </details>
 
@@ -668,6 +675,7 @@ We welcome contributions! See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
 
 - Submit new servers via PR
 - Improve existing descriptions and links
+- If you find this list useful, consider starring the repo so more people discover these servers
 
 **Note:** Please do not submit servers you created recently. We focus on official servers and community-adopted projects proven in real-world usage. Quality over quantity.
 
