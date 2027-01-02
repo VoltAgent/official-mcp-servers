@@ -164,6 +164,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Decodo/mcp-server](https://github.com/Decodo/mcp-server)** - Web scraping and proxy tools from Decodo
 - **[Apify](https://github.com/apify/apify-mcp-server)** - Run Apify Actors for scraping and automation
 - **[Firecrawl](https://github.com/firecrawl/firecrawl-mcp-server)** - Search, scrape and crawl the web; query Firecrawl Alexandria data
+- **[crawlapi](https://github.com/crawlapi-dev/crawl)** - Scrape public web pages, JS sites, PDFs, Office docs, YouTube transcripts, and public X posts into clean markdown or structured JSON
 - **[Chrome DevTools](https://github.com/ChromeDevTools/chrome-devtools-mcp)** - Control and inspect Chrome with DevTools
 - **[Playwright](https://github.com/microsoft/playwright-mcp)** - Browser automation with Playwright
 - **[Scrapfly](https://github.com/scrapfly/scrapfly-mcp)** - Web scraping and data extraction via Scrapfly
