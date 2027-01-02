@@ -690,6 +690,7 @@ An MCP server can read your data and act on your behalf, so who built it matters
 - **[Laws.sg](https://laws.sg)** - Search Singapore statutes and subsidiary legislation
 - **[Grades.com](https://www.grades.com/product/reviews-mcp)** - Read reviews, draft replies and send review requests
 - **[Prosode](https://github.com/jordan-gibbs/prosode)** - Train writing-style LoRAs and render fact-checked prose
+- **[Inbox eSIM](https://inboxesim.com/mcp-docs)** - Travel eSIM plans, cross-brand price comparison, device checks, checkout links
 </details>
 
 ## 🔒 Security Notice
